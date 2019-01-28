@@ -2,7 +2,9 @@ Welcome to the SU Gamification wiki!
 
 # Reference Documentation
 
-* [Storyboard and UI](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/Storyboard.pdf)
+* Storyboard and UI
+    * [Full Storyboard](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/Storyboard.pdf)
+    * [Individual panels]()
 * User Stories
 * Use Cases
 * Requirements
