@@ -11,7 +11,7 @@ Welcome to the SU Gamification wiki!
 * Project Overview
     * [Project Description]()
     * [Glossary]()
-    * [Similar Products]()
+    * [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
 
 # Meeting Minutes
 
