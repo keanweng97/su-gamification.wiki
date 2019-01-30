@@ -22,9 +22,11 @@
 5. System directs user to homepage
 
 `Exceptions:`
+
 1. If email not associated with ualberta domain <br></br>
 1.1 System displays error <br></br>
-1.2 System remains on login page <br></br>
+1.2 System remains on login page
+
 3. There is no account with the provided login info <br></br>
 3.1 System displays error <br></br>
 3.2 System remains on authentication page
@@ -48,6 +50,7 @@
 2. System shows a list of ongoing tasks
 
 `Exceptions:`
+
 2. No tasks exist <br></br>
 2.1 System displays a message saying no tasks currently available
 
@@ -97,9 +100,11 @@
 6. System directs user back to homepage
 
 `Exceptions:`
+
 1. No surveys exists <br></br>
 1.1 System displays message saying no surveys available<br></br>
-1.2 System remains on homepage <br></br>
+1.2 System remains on homepage
+
 4. User clicks cancel button or back on mobile <br></br>
 4.1 System returns user to homepage 
 
@@ -126,9 +131,11 @@
 6. System directs user back to homepage
 
 `Exceptions:`
+
 1. No quizzes exist <br></br>
 1.1 System displays message saying no quizzes available <br></br>
-1.2 System remains on homepage <br></br>
+1.2 System remains on homepage
+
 4. User clicks cancel or back on mobile <br></br>
 4.1 System returns user back homepage
 
@@ -152,6 +159,7 @@
 3. System directs user to new page with event details
 
 `Exceptions:`
+
 1. No events exist <br></br>
 1.1 System displays message saying no events available <br></br>
 1.2 System remains on homepage
@@ -177,6 +185,7 @@
 4. System greys out button.
 
 `Exceptions:`
+
 3. User not at event location <br></br>
 3.1 System displays message saying user not inbound of event <br></br>
 3.2 System remains on event info page 
@@ -227,13 +236,17 @@
 6. System decreases quantity of item and sends coupon to users inventory
 
 `Exceptions:`
+
 1. Item is out of stock <br></br>
-1.1 System greys out item <br></br>
+1.1 System greys out item
+
 3. User clicks cancel button or back on mobile <br></br>
-3.1 System remains on shop page <br></br>
+3.1 System remains on shop page
+
 4. User has insufficient points <br></br>
 4.1 System displays message saying user has insufficient points <br></br>
-4.2 System remains on shop page <br></br>
+4.2 System remains on shop page
+
 6. Last item was bought <br></br>
 6.1 System decrements item quantity <br></br>
 6.2 System greys out screen 
