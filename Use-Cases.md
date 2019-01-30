@@ -270,7 +270,7 @@
 `Postcondition:`
 
 `Basic flow:`
-1. User clicks on item they want to purchase
+1. Blank
 
 `Exceptions:`
 1. Blank <br></br>
