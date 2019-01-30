@@ -261,19 +261,32 @@
 ## 1. Authentication
 
 `Actors:` Admin
-`Description:` 
 
-`Trigger:` 
+`Description:` Let the admin log in through their ualberta account.
 
-`Precondition:` 
+`Trigger:` Admin presses Admin Account
 
-`Postcondition:`
+`Precondition:` Account is an admin account
+
+`Postcondition:` Administrator will be able to view admin Home page
 
 `Basic flow:`
-1. Blank
+1. Admin presses enters email and presses Admin Account
+2. System redirects them to university of alberta authentication page
+3. Admin enters their email and password 
+4. System verifies login information
+5. System redirects admin to Administrator Homepage
 
 `Exceptions:`
-1. Blank <br></br>
+1. If email is does not have administrator privileges <br></br>
+1.1 System displays error <br></br>
+1.2 System remains on login page 
+
+3. There is no account with the provided login info <br></br>
+3.1 System displays error <br></br>
+3.2 System remains on authentication page
+
+
 
 
 
