@@ -254,3 +254,26 @@
 ***
 
 
+# Admin
+
+***
+
+## 1. Authentication
+
+`Actors:` Admin
+`Description:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on item they want to purchase
+
+`Exceptions:`
+1. Blank <br></br>
+
+
+
