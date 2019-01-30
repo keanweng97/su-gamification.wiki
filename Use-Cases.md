@@ -23,7 +23,7 @@
 
 `Exceptions:`
 1. If email not associated with ualberta domain <br></br>
-1.1 System displays error
+1.1 System displays error <br></br>
 1.2 System remains on login page <br></br>
 3. There is no account with the provided login info <br></br>
 3.1 System displays error <br></br>
@@ -70,7 +70,7 @@
 2. System displays drop-down menu options
 3. User clicks on profile tab
 4. System retrieves details about user from database
-5. System directs user to profile tab with users profile details.
+5. System directs user to a new page with users profile details.
 
 `Exceptions:`
 
@@ -133,3 +133,111 @@
 4.1 System returns user back homepage
 
 ***
+
+## 6. View Event 
+
+`Actors:` User
+
+`Description:` Let a see more information about an event.
+
+`Trigger:` Event was clicked
+
+`Precondition:` User is on homepage, events exists
+
+`Postcondition:`
+
+`Basic flow:`
+1. User selects event
+2. System retrieves event details from database
+3. System directs user to new page with event details
+
+`Exceptions:`
+1. No events exist <br></br>
+1.1 System displays message saying no events available <br></br>
+1.2 System remains on homepage
+
+***
+
+## 7. Attend an Event
+
+`Actors:` User
+
+`Description:` Let a user prove they were at the event.
+
+`Trigger:` Attend event button was pressed.
+
+`Precondition:` User is on event info page
+
+`Postcondition:`
+
+`Basic flow:`
+1. User arrives at event location.
+2. User clicks attend event button.
+3. System determines if user is at event via geolocation.
+4. System greys out button.
+
+`Exceptions:`
+3. User not at event location <br></br>
+3.1 System displays message saying user not inbound of event <br></br>
+3.2 System remains on event info page 
+
+***
+
+## 8. View Shop
+
+`Actors:` User
+
+`Description:` Let a user view purchasable items from the shop.
+
+`Trigger:` Shop tab was pressed in the drop-down menu.
+
+`Precondition:` User is logged in.
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks drop-down menu
+2. System displays drop-down menu options
+3. User clicks on shop tab
+4. System retrieves details about shop from database
+5. System directs user to a new page with shop details.
+
+`Exceptions:`
+
+***
+
+## 9. Buy items from the Shop
+
+`Actors:` User
+
+`Description:` Let a user purchase items from the shop.
+
+`Trigger:` Item was clicked in the shop page.
+
+`Precondition:` User is on shop page
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on item they want to purchase
+2. System displays message showing more info and confirmation and cancel button
+3. User clicks confirmation button
+4. System determines if user has sufficient points
+5. System confirms purchase
+6. System decreases quantity of item and sends coupon to users inventory
+
+`Exceptions:`
+1. Item is out of stock <br></br>
+1.1 System greys out item <br></br>
+3. User clicks cancel button or back on mobile <br></br>
+3.1 System remains on shop page <br></br>
+4. User has insufficient points <br></br>
+4.1 System displays message saying user has insufficient points <br></br>
+4.2 System remains on shop page <br></br>
+6. Last item was bought <br></br>
+6.1 System decrements item quantity <br></br>
+6.2 System greys out screen 
+
+***
+
+
