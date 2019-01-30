@@ -253,6 +253,69 @@
 
 ***
 
+## 10. Exit a Quiz
+
+`Actors:` User
+
+`Description:` Let a user exit a quiz without completion.
+
+`Trigger:` Cancel button was pressed or back on mobile.
+
+`Precondition:` User is on quiz page
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on cancel button
+2. System directs user back to homepage
+
+`Exceptions:`
+
+***
+
+## 11. Exit a Survey
+
+`Actors:` User
+
+`Description:` Let a user exit a survey without completion.
+
+`Trigger:` Cancel button was pressed or back on mobile.
+
+`Precondition:` User is on survey page
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on cancel button
+2. System directs user back to homepage
+
+`Exceptions:`
+
+***
+
+## 12. View event location on google maps
+
+`Actors:` User
+
+`Description:` Let a user see the location of the event on the google map application.
+
+`Trigger:` Map icon was pressed
+
+`Precondition:` User is on event info page
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on map icon
+2. System redirects user to google maps application
+3. System displays location of event on map
+
+`Exceptions:`
+
+2. User does not have google maps. <br></br>
+2.1 System redirects user to apple store or play store to download google maps.
+
+***
 
 # Admin
 
