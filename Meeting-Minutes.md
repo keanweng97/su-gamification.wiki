@@ -1,0 +1,32 @@
+In the following document contains all of the meeting minutes for each meet up that the group has done thus far. It includes the names of the individuals who came, who did what, and how long the meet up was for. 
+
+### January 18th, 2019.
+
+* Who: Everyone attended
+* What: We discussed our project and what software we were going to use for the project at hand.
+* How Long: 3 Hours
+
+### January 21st, 2019.
+
+* Who: Everyone attended + Client + TA
+* What: We discussed our project with our client and gained valuable information as to what the client is looking for with the project and what aspects he wanted implemented.
+* How Long: 1 Hour
+
+### January 23rd, 2019.
+
+* Who: Everyone attended
+* What: We planned out our storyboard and adapted Adobe XD for our storyboard - planning out how exactly we were going to go about implementing the gamification part of the application.
+* How Long: 5 Hours
+
+### January 25th, 2019.
+
+* Who: Chase Buhler, Marissa Snihur, Ivan Tse, Andy Li, James Jewitt
+* What: Continued doing the mock up of the storyboard, finished off some basic information that was needed, started the use cases and the user stories for the application.
+* How Long: 4 Hours
+
+### January 28th, 2019.
+
+* Who: Everyone attended + TA + Tec Team
+* What: Met up to have a conference with the Tec Team about requirements for the application and things that we could collaborate on together, afterwards figured out some information to deal with the gamification of the application such as challenges etc. 
+* How Long: 2 Hours
+
