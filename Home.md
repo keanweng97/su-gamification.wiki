@@ -12,8 +12,7 @@ Welcome to the SU Gamification wiki!
     * [Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Project-Description)
     * [Glossary](https://github.com/cmput401-winter2019/su-gamification/wiki/Glossary)
     * [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
-
-# Meeting Minutes
+* [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
 
 # Sprint 1
 
