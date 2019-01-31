@@ -317,6 +317,54 @@
 
 ***
 
+## 13. View Inventory
+
+`Actors:` User
+
+`Description:` Allow a user to see their unredeemed items they have bought.
+
+`Trigger:` Inventory tab was clicked on the drop-down menu.
+
+`Precondition:` User is logged in
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks drop-down menu
+2. System displays drop-down menu options
+3. User clicks on inventory tab
+4. System retrieves details about users inventory from database
+5. System directs user to a new page with users inventory details.
+
+`Exceptions:`
+
+***
+
+## 14. View coupon
+
+`Actors:` User
+
+`Description:` Allow a user to see a coupon code when clicked on an unredeemed item.
+
+`Trigger:` Item was clicked
+
+`Precondition:` User is on inventory page, items exists
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on item 
+2. System retrieves coupon linked to user from database
+3. System displays coupon
+
+`Exceptions:`
+
+1. No items exists <br></br>
+1.1 System displays message saying no items redeemable <br></br>
+1.2 System stays on inventory page
+
+***
+
 # Admin
 
 ***
