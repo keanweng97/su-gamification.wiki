@@ -365,6 +365,58 @@
 
 ***
 
+## 15. View Challenges
+
+`Actors:` User
+
+`Description:` Allow a user to see challenges they have completed and in-progress.
+
+`Trigger:` N/A
+
+`Precondition:` User is on profile page
+
+`Postcondition:`
+
+`Basic flow:`
+1. System retrieved profile details (which include challenges in-progress and completed) from database
+2. System displays info on profile page
+3. User can scroll switch between tabs on a view to see completed and in-progress challenges
+
+`Exceptions:`
+
+3. No challenges <br></br>
+3.1.1 System displays message saying no challenges currently available <br></br>
+3.2.1 System remains on profile page
+
+3. No in-progress challenges completed <br></br>
+3.1.2 System displays message saying no challenges completed <br></br>
+3.2.2 System remains on profile page
+
+***
+
+## 16. View Transaction Logs
+
+`Actors:` User
+
+`Description:` Allow a user to see the movement of their points.
+
+`Trigger:` Transaction tab was clicked on the drop-down menu.
+
+`Precondition:` User is logged in
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks drop-down menu
+2. System displays drop-down menu options
+3. User clicks on transaction tab
+4. System retrieves details about users transactions from database
+5. System directs user to a new page with users transaction details.
+
+`Exceptions:`
+
+***
+
 # Admin
 
 ***
