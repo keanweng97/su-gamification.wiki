@@ -30,3 +30,9 @@ In the following document contains all of the meeting minutes for each meet up t
 * What: Met up to have a conference with the Tec Team about requirements for the application and things that we could collaborate on together, afterwards figured out some information to deal with the gamification of the application such as challenges etc. 
 * How Long: 2 Hours
 
+### February 1st, 2019.
+
+* Who: Everyone attended + TA
+* What: Met up with the TA to discuss progress on sprint 1, and asked questions to clarify pressing issues.
+* How Long: 30 Minutes
+
