@@ -695,5 +695,164 @@
 5. Admin clicks cancel button or back on mobile <br></br>
 5.1 System directs admin back to quizzes page
 
+***
 
+## 11. Delete/End Events
 
+`Actors:` Admin
+
+`Description:` Let the admin end an Event.
+
+`Trigger:` Close button was clicked
+
+`Precondition:` Admin is on events page
+
+`Postcondition:` Event closed and removed from events page
+
+`Basic flow:`
+1. Admin clicks close button
+2. System displays message asking for confirmation
+3. Admin clicks confirm button
+4. System removes event from event page
+5. System remains on events page
+
+`Exceptions:`
+
+3. Admin clicks cancel button or back on mobile <br></br>
+3.1 System directs admin back to events page
+
+***
+
+## 12. Delete/End Quiz
+
+`Actors:` Admin
+
+`Description:` Let the admin end a Quiz.
+
+`Trigger:` Close button was clicked
+
+`Precondition:` Admin is on quizzes page
+
+`Postcondition:` Quiz closed and removed from quizzes page
+
+`Basic flow:`
+1. Admin clicks close button
+2. System displays message asking for confirmation
+3. Admin clicks confirm button
+4. System removes quiz from quizzes page
+5. System remains on quizzes page
+
+`Exceptions:`
+
+3. Admin clicks cancel button or back on mobile <br></br>
+3.1 System directs admin back to quizzes page
+
+***
+
+## 13. Delete/End Survey
+
+`Actors:` Admin
+
+`Description:` Let the admin end a Survey.
+
+`Trigger:` Close button was clicked
+
+`Precondition:` Admin is on surveys page
+
+`Postcondition:` Survey closed and removed from surveys page
+
+`Basic flow:`
+1. Admin clicks close button
+2. System displays message asking for confirmation
+3. Admin clicks confirm button
+4. System removes survey from surveys page
+5. System remains on surveys page
+
+`Exceptions:`
+
+3. Admin clicks cancel button or back on mobile <br></br>
+3.1 System directs admin back to surveys page
+
+***
+
+## 14. View Challenges
+
+`Actors:` Admin
+
+`Description:` Let the admin view existing challenges.
+
+`Trigger:` N/A
+
+`Precondition:` Account is an admin account, Admin logged in
+
+`Postcondition:` Administrator will be able to view Challenges page
+
+`Basic flow:`
+1. Admin clicks drop-down menu
+2. System displays drop-down menu options
+3. Admin clicks on challenges tab 
+4. System retrieves list of challenge details from database
+5. System directs admin to a new page with challenge details
+
+`Exceptions:`
+
+5. There is no challenges ongoing <br></br>
+5.1 System displays message saying no challenges ongoing <br></br>
+5.2 System remains on challenges page
+
+***
+
+## 15. Add Challenges
+
+`Actors:` Admin
+
+`Description:` Let the admin add new challenges.
+
+`Trigger:` Add button was clicked
+
+`Precondition:` Admin is on challenges page
+
+`Postcondition:` New challenge added
+
+`Basic flow:`
+1. Admin clicks add button
+2. System directs admin to create challenge page
+3. Admin enters information on challenges
+4. Admin clicks confirm
+5. System adds new challenge to database and updates challenges page
+6. System directs admin back to challenges page
+
+`Exceptions:`
+
+4. Admin clicks cancel button or back on mobile <br></br>
+4.1 System directs admin back to challenges page <br></br>
+
+***
+
+## 16. Edit Challenges
+
+`Actors:` Admin
+
+`Description:` Let the admin edit existing challenges.
+
+`Trigger:` Edit button was clicked
+
+`Precondition:` Admin is on challenges page
+
+`Postcondition:` Existing challenge changed
+
+`Basic flow:`
+1. Admin clicks edit button
+2. System retrieves challenge info
+3. System directs admin to edit challenge page
+4. Admin changes info
+5. Admin clicks confirm button
+6. System updates challenge details in database and updates challenges page (Users profile page)
+7. System directs admin back to challenges page
+
+`Exceptions:`
+
+5. Admin clicks cancel button or back on mobile <br></br>
+5.1 System directs admin back to challenges page
+
+***
