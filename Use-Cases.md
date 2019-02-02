@@ -266,7 +266,7 @@
 `Postcondition:`
 
 `Basic flow:`
-1. User clicks on cancel button
+1. User clicks on cancel button or back on mobile
 2. System directs user back to homepage
 
 `Exceptions:`
@@ -286,7 +286,7 @@
 `Postcondition:`
 
 `Basic flow:`
-1. User clicks on cancel button
+1. User clicks on cancel button or back on mobile
 2. System directs user back to homepage
 
 `Exceptions:`
@@ -449,7 +449,251 @@
 3.1 System displays error <br></br>
 3.2 System remains on authentication page
 
+***
 
+## 2. View Events
+
+`Actors:` Admin
+
+`Description:` Let the admin see a list of ongoing events.
+
+`Trigger:` Event tab was clicked on the drop-down menu.
+
+`Precondition:` Account is an admin account, Admin logged in
+
+`Postcondition:` Administrator will be able to view events page
+
+`Basic flow:`
+1. Admin clicks drop-down menu
+2. System displays drop-down menu options
+3. Admin clicks on events tab 
+4. System retrieves list of event details from database
+5. System directs admin to a new page with event details
+
+`Exceptions:`
+
+5. There is no events ongoing <br></br>
+5.1 System displays message saying no events ongoing <br></br>
+5.2 System remains on events page
+
+***
+
+## 3. View Quizzes
+
+`Actors:` Admin
+
+`Description:` Let the admin see a list of ongoing quizzes.
+
+`Trigger:` Quiz tab was clicked on the drop-down menu.
+
+`Precondition:` Account is an admin account, Admin logged in
+
+`Postcondition:` Administrator will be able to view quizzes page
+
+`Basic flow:`
+1. Admin clicks drop-down menu
+2. System displays drop-down menu options
+3. Admin clicks on quiz tab 
+4. System retrieves list of quiz details from database
+5. System directs admin to a new page with quiz details
+
+`Exceptions:`
+
+5. There is no quizzes ongoing <br></br>
+5.1 System displays message saying no quizzes ongoing <br></br>
+5.2 System remains on quizzes page
+
+***
+
+## 4. View Surveys
+
+`Actors:` Admin
+
+`Description:` Let the admin see a list of ongoing surveys.
+
+`Trigger:` Survey tab was clicked on the drop-down menu.
+
+`Precondition:` Account is an admin account, Admin logged in
+
+`Postcondition:` Administrator will be able to view Surveys page
+
+`Basic flow:`
+1. Admin clicks drop-down menu
+2. System displays drop-down menu options
+3. Admin clicks on surveys tab 
+4. System retrieves list of survey details from database
+5. System directs admin to a new page with survey details
+
+`Exceptions:`
+
+5. There is no surveys ongoing <br></br>
+5.1 System displays message saying no surveys ongoing <br></br>
+5.2 System remains on surveys page
+
+***
+
+## 5. Add Events
+
+`Actors:` Admin
+
+`Description:` Let the admin add new events.
+
+`Trigger:` Add button was clicked on
+
+`Precondition:` Admin is on events page
+
+`Postcondition:` New event added
+
+`Basic flow:`
+1. Admin clicks add button
+2. System directs admin to create event page
+3. Admin enters information on event
+4. Admin clicks confirm
+5. System adds new event detail to database and updates events page
+6. System directs admin back to events page
+
+`Exceptions:`
+
+4. Admin clicks cancel button or back on mobile <br></br>
+4.1 System directs admin back to events page
+
+***
+
+## 6. Add Quizzes
+
+`Actors:` Admin
+
+`Description:` Let the admin add new quizzes.
+
+`Trigger:` Add button was clicked on
+
+`Precondition:` Admin is on quizzes page
+
+`Postcondition:` New quiz added
+
+`Basic flow:`
+1. Admin clicks add button
+2. System directs admin to create quiz page
+3. Admin enters information on quiz
+4. Admin clicks confirm
+5. System adds new quiz detail to database and updates quiz page
+6. System directs admin back to quizzes page
+
+`Exceptions:`
+
+4. Admin clicks cancel button or back on mobile <br></br>
+4.1 System directs admin back to quiz page
+
+***
+
+## 7. Add Surveys
+
+`Actors:` Admin
+
+`Description:` Let the admin add new surveys.
+
+`Trigger:` Add button was clicked on
+
+`Precondition:` Admin is on surveys page
+
+`Postcondition:` New survey added
+
+`Basic flow:`
+1. Admin clicks add button
+2. System directs admin to create survey page
+3. Admin enters information on survey
+4. Admin clicks confirm
+5. System adds new survey detail to database and updates surveys page
+6. System directs admin back to surveys page
+
+`Exceptions:`
+
+4. Admin clicks cancel button or back on mobile <br></br>
+4.1 System directs admin back to surveys page
+
+***
+
+## 8. Edit Events
+
+`Actors:` Admin
+
+`Description:` Let the admin edit existing events.
+
+`Trigger:` Edit button was clicked on
+
+`Precondition:` Admin is on events page
+
+`Postcondition:` Existing event changed
+
+`Basic flow:`
+1. Admin clicks edit button
+2. System retrieves event info
+3. System directs admin to edit event page
+4. Admin changes info
+5. Admin clicks confirm button
+6. System updates event details in database and updates events page
+7. System directs admin back to events page
+
+`Exceptions:`
+
+5. Admin clicks cancel button or back on mobile <br></br>
+5.1 System directs admin back to events page
+
+***
+
+## 9. Edit Quizzes
+
+`Actors:` Admin
+
+`Description:` Let the admin edit existing quizzes.
+
+`Trigger:` Edit button was clicked on
+
+`Precondition:` Admin is on quizzes page
+
+`Postcondition:` Existing quiz changed
+
+`Basic flow:`
+1. Admin clicks edit button
+2. System retrieves quiz info
+3. System directs admin to edit quiz page
+4. Admin changes info
+5. Admin clicks confirm button
+6. System updates quiz details in database and updates quizzes page
+7. System directs admin back to quizzes page
+
+`Exceptions:`
+
+5. Admin clicks cancel button or back on mobile <br></br>
+5.1 System directs admin back to quizzes page
+
+***
+
+## 10. Edit Surveys
+
+`Actors:` Admin
+
+`Description:` Let the admin edit existing surveys.
+
+`Trigger:` Edit button was clicked on
+
+`Precondition:` Admin is on surveys page
+
+`Postcondition:` Existing survey changed
+
+`Basic flow:`
+1. Admin clicks edit button
+2. System retrieves survey info
+3. System directs admin to edit survey page
+4. Admin changes info
+5. Admin clicks confirm button
+6. System updates survey details in database and updates surveys page
+7. System directs admin back to surveys page
+
+`Exceptions:`
+
+5. Admin clicks cancel button or back on mobile <br></br>
+5.1 System directs admin back to quizzes page
 
 
 
