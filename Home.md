@@ -13,6 +13,7 @@ Welcome to the SU Gamification wiki!
     * [Glossary](https://github.com/cmput401-winter2019/su-gamification/wiki/Glossary)
     * [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
 * [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
+* [Gantt Chart](https://docs.google.com/spreadsheets/d/1GxohFZqzcBocizi79fs4uNl1Pb6G4Ve-9zuxM7-Bc9I/edit#gid=1115838130)
 
 # Sprint 1
 
