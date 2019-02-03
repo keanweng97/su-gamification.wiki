@@ -902,6 +902,8 @@
 
 2. No statistics available at inception of app <br></br>
 2.1 Displays empty charts
+4. No statistics available at inception of app <br></br>
+4.1 Displays empty charts
 
 ***
 
