@@ -856,3 +856,52 @@
 5.1 System directs admin back to challenges page
 
 ***
+
+## 17. View Transaction Logs
+
+`Actors:` Admin
+
+`Description:` Let the admin view where the points are being spent
+
+`Trigger:` N/A
+
+`Precondition:` Admin is on transaction page
+
+`Postcondition:` N/A
+
+`Basic flow:`
+1. Admin clicks transaction page from dropdown
+2. System retrieves all transaction made and displays on transaction page
+
+`Exceptions:`
+
+2. No transaction has been made <br></br>
+2.1 Displays empty page
+
+***
+
+## 18. View Statistics Page
+
+`Actors:` Admin
+
+`Description:` Let the admin view general statistics 
+
+`Trigger:` Adminn clicks on one of the options to display statistics
+
+`Precondition:` Admin is on transaction page
+
+`Postcondition:` Desired statistics displayed on screen
+
+`Basic flow:`
+1. Admin clicks on statistics from dropdown
+2. System retrieves the default shop statistic  
+3. Admin selects a semester, an activity or event
+4. System retrieves results and displays on screen
+
+`Exceptions:`
+
+2. No statistics available at inception of app <br></br>
+2.1 Displays empty charts
+
+***
+
