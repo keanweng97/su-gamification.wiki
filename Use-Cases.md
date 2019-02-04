@@ -2,7 +2,9 @@
 
 ***
 
-## 1. User Authentication
+## Use Case 1. User Authentication
+
+`Related to user story :` 1.01
 
 `Actors:` User
 
@@ -33,11 +35,13 @@
 
 ***
 
-## 2. View Tasks
+## Use Case 2 View Default Home Page
+
+`Related to user story :` 1.02
 
 `Actors:` User
 
-`Description:` Let the user tasks that are currently going on for the week 
+`Description:` Let the user see all the events that are going on
 
 `Trigger:` N/A
 
@@ -47,16 +51,18 @@
 
 `Basic flow:`
 1. User scrolls up and down on the main page 
-2. System shows a list of ongoing tasks
+2. System shows a list of ongoing events
 
 `Exceptions:`
 
-2. No tasks exist <br></br>
-2.1 System displays a message saying no tasks currently available
+2. No events exist <br></br>
+2.1 System displays a message saying no events currently available
 
 ***
 
-## 3. View Profile
+## Use Case 3. View Profile
+
+`Related to user story :` 1.03
 
 `Actors:` User
 
@@ -79,7 +85,9 @@
 
 ***
 
-## 4. Complete a Survey
+## Use Case 4. Complete a Survey / Level up
+
+`Related to user story :` 1.04  & 1.06
 
 `Actors:` User
 
@@ -110,7 +118,9 @@
 
 ***
 
-## 5. Complete a Quiz
+## Use case 5. Complete a Quiz
+
+`Related to user story :` 1.04 & 1.07
 
 `Actors:` User
 
@@ -141,32 +151,9 @@
 
 ***
 
-## 6. View Event 
+## Use Case 6. Attend an Event
 
-`Actors:` User
-
-`Description:` Let a see more information about an event.
-
-`Trigger:` Event was clicked
-
-`Precondition:` User is on homepage, events exists
-
-`Postcondition:`
-
-`Basic flow:`
-1. User selects event
-2. System retrieves event details from database
-3. System directs user to new page with event details
-
-`Exceptions:`
-
-1. No events exist <br></br>
-1.1 System displays message saying no events available <br></br>
-1.2 System remains on homepage
-
-***
-
-## 7. Attend an Event
+`Related to user story :` 1.05
 
 `Actors:` User
 
@@ -191,31 +178,9 @@
 3.2 System remains on event info page 
 
 ***
+## Use case 7. Buy items from the Shop
 
-## 8. View Shop
-
-`Actors:` User
-
-`Description:` Let a user view purchasable items from the shop.
-
-`Trigger:` Shop tab was pressed in the drop-down menu.
-
-`Precondition:` User is logged in.
-
-`Postcondition:`
-
-`Basic flow:`
-1. User clicks drop-down menu
-2. System displays drop-down menu options
-3. User clicks on shop tab
-4. System retrieves details about shop from database
-5. System directs user to a new page with shop details.
-
-`Exceptions:`
-
-***
-
-## 9. Buy items from the Shop
+`Related to user story :` 1.08
 
 `Actors:` User
 
@@ -253,27 +218,35 @@
 
 ***
 
-## 10. Exit a Quiz
+## Use Case 8. View Event 
+
+`Related to user story :` 1.09
 
 `Actors:` User
 
-`Description:` Let a user exit a quiz without completion.
+`Description:` Let a see more information about an event.
 
-`Trigger:` Cancel button was pressed or back on mobile.
+`Trigger:` Event was clicked
 
-`Precondition:` User is on quiz page
+`Precondition:` User is on homepage, events exists
 
 `Postcondition:`
 
 `Basic flow:`
-1. User clicks on cancel button or back on mobile
-2. System directs user back to homepage
+1. User selects event
+2. System retrieves event details from database
+3. System directs user to new page with event details
 
 `Exceptions:`
 
-***
+1. No events exist <br></br>
+1.1 System displays message saying no events available <br></br>
+1.2 System remains on homepage
 
-## 11. Exit a Survey
+***
+## Use Case 9. Exit a Survey
+
+`Related to user story :` 1.10
 
 `Actors:` User
 
@@ -293,7 +266,55 @@
 
 ***
 
-## 12. View event location on google maps
+## Use Case 10. Exit a Quiz
+
+`Related to user story :` 1.11
+
+`Actors:` User
+
+`Description:` Let a user exit a quiz without completion.
+
+`Trigger:` Cancel button was pressed or back on mobile.
+
+`Precondition:` User is on quiz page
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on cancel button or back on mobile
+2. System directs user back to homepage
+
+`Exceptions:`
+
+***
+
+## Use Case 11. View Shop
+
+`Related to user story :` 1.12
+
+`Actors:` User
+
+`Description:` Let a user view purchasable items from the shop.
+
+`Trigger:` Shop tab was pressed in the drop-down menu.
+
+`Precondition:` User is logged in.
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks drop-down menu
+2. System displays drop-down menu options
+3. User clicks on shop tab
+4. System retrieves details about shop from database
+5. System directs user to a new page with shop details.
+
+`Exceptions:`
+
+***
+## Use Case 12. View event location on google maps
+
+`Related to user story :` 1.13
 
 `Actors:` User
 
@@ -317,7 +338,27 @@
 
 ***
 
-## 13. View Inventory
+## Use Case 13. View Help
+
+`Related to user story :` 1.14
+
+`Actors:` User
+
+`Description:` Allow a user to get  help or contact someone
+
+`Trigger:` Help/Contact was clicked on dropdown  menu
+
+`Precondition:` User is on help page
+
+`Postcondition:`
+
+`Basic flow:`
+1. User clicks on help on drop down
+2. System redirects them to help page and displays information for help/contact
+***
+## Use Case 14. View Inventory
+
+`Related to user story :` 1.18
 
 `Actors:` User
 
@@ -337,10 +378,14 @@
 5. System directs user to a new page with users inventory details.
 
 `Exceptions:`
+4. Inventory is empty<br></br>
+3.1.1 System displays message saying inventory is currently empty<br></br>
+3.2.1 System remains on Inventory page
 
 ***
+## Use Case 15. View coupon
 
-## 14. View coupon
+`Related to user story :` 1.20
 
 `Actors:` User
 
@@ -365,7 +410,72 @@
 
 ***
 
-## 15. View Challenges
+## Use Case 16. Complete Challenges
+
+`Related to user story :` 1.23
+
+`Actors:` User
+
+`Description:`  Allows user to complete challenge
+
+`Trigger:` N/A
+
+`Precondition:` User is on profile page and challenge is not completed
+
+`Postcondition:` User is on profile page and challenge is completed
+
+`Basic flow:`
+1. System retrieved profile details (which include challenges in-progress and completed) from database
+2. System displays info on profile page
+3. User completes challenge ( eg Completing event Use Case 1.05 ) and returns to profile page
+4. System retrieved profile details (which include challenges in-progress and completed) from database
+5. System displays correct challenge as completed
+
+`Exceptions:`
+
+3. No challenges <br></br>
+3.1.1 System displays message saying no challenges currently available <br></br>
+3.2.1 System remains on profile page
+
+3. No in-progress challenges completed <br></br>
+3.1.2 System displays message saying no challenges completed <br></br>
+3.2.2 System remains on profile page
+
+3. No challenges <br></br>
+3.1.1 System displays message saying no challenges currently available <br></br>
+3.2.1 System remains on profile page
+
+***
+## Use Case 17. View Leaderboard
+
+`Related to user story :` 1.24
+
+`Actors:` User
+
+`Description:` Allow a user to see leaderboard
+
+`Trigger:` 
+
+`Precondition:` User is on any page that isn't leaderboards
+
+`Postcondition:`  User is on leaderboards page and is able to view the leaderboard
+
+`Basic flow:`
+1. User clicks drop-down menu
+2. System displays drop-down menu options
+3. User clicks on leaderboard tab
+4. System retrieves details about users leaderboard from database and displays on screen
+
+`Exceptions:`
+
+4. System failure to retrieve database <br></br>
+4.1 System displays empty  list on leaderboards page <br></br>
+
+***
+
+## Use Case 18. View Challenges
+
+`Related to user story :` 1.25
 
 `Actors:` User
 
@@ -393,8 +503,9 @@
 3.2.2 System remains on profile page
 
 ***
+## Use Case 19. View Transaction Logs
 
-## 16. View Transaction Logs
+`Related to user story :` 1.29
 
 `Actors:` User
 
@@ -414,6 +525,9 @@
 5. System directs user to a new page with users transaction details.
 
 `Exceptions:`
+4. No transactions have been made<br></br>
+1.1 System displays empty page <br></br>
+1.2 System remains on transaction page 
 
 ***
 
