@@ -5,8 +5,8 @@ Word | Definition
 **[User](https://www.merriam-webster.com/dictionary/user)** | An individual that uses the application.
 **[Admin](https://www.dictionary.com/browse/admin)** | An individual who maintains the application.
 **[Task](https://www.merriam-webster.com/dictionary/task)** | An event, quiz or survey.
-**[Event](https://www.merriam-webster.com/dictionary/event)** | A social occasion that users attend.
-**[Survey](https://www.merriam-webster.com/dictionary/survey)** | A short form users can answer to earn points
+**[Event](https://www.merriam-webster.com/dictionary/event)** | A social occasion that users can attend for points.
+**[Survey](https://www.merriam-webster.com/dictionary/survey)** | A short form users can fill in to earn points.
 **[Quiz](https://www.merriam-webster.com/dictionary/quiz)** | A short test users can take to earn points.
 **[Experience](https://www.dictionary.com/browse/experience)** | Numerical value used to level up in the application.
 **[Level](https://www.merriam-webster.com/dictionary/level)** | A rank which increases depending on experience gained.
