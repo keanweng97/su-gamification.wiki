@@ -1,0 +1,295 @@
+## Authentication
+> **As a User** <br></br>
+> **I want** to authenticate with my University of Alberta account<br></br>
+> **So that** I can get access to the app's functionalities.
+
+> **Acceptance Tests**
+> 1. Login as user with correct information
+> 2. Input incorrect information and make sure it doesn't allow the user to continue
+
+***
+## View Tasks
+> **As a User** <br></br>
+> **I want** to be able to see events/surveys/quizzes that are currently going on for the week<br></br>
+> **So that** I can attend theses events if I choose to.
+
+> **Acceptance Tests**
+> 1. User should be able to see all of the events in a list as well as all of the surveys and quizzes if they choose to.
+
+***
+
+## View Profile
+> **As a User** <br></br>
+> **I want** to be able to view my profile<br></br>
+> **So that** I can see my level, points, my history of attending events, surveys and quizzes.
+
+> **Acceptance Tests**
+> 1. Need to ensure the button in the dropdown menu will open. 
+> 2. When the profile button is clicked, it will take me to my profile. 
+> 3. User input is their specific user data.
+
+***
+
+## Level Up
+> **As a User** <br></br>
+> **I want** to be able to level up<br></br>
+> **So that** I can see my progression throughout the user of the application.
+
+> **Acceptance Tests**
+> 1. Need to make sure that when the user has enough experience to level up that the marker levels up, and 
+> 2. that when the user doesn't have enough experience to level up their level stays constant.
+
+***
+
+## Present at an Event
+> **As a User** <br></br>
+> **I want** to be able to indicate I was present at an event<br></br>
+> **So that** I can receive points and experience for being there.
+
+> **Acceptance Tests**
+> 1. Need to make sure that if the user is in the geographic area 
+> 2. That they can submit that they are there 
+> 3. That they receive the points/exp for going to the event
+
+***
+
+## Complete Surveys
+> **As a User** <br></br>
+> **I want** to be able to complete a survey<br></br>
+> **So that** I can receive points and experience for completing it.
+
+> **Acceptance Tests**
+> 1. Need to make sure that the user can open a survey 
+> 2. Type/Enter in the fields of the survey 
+> 3. Submit the survey 
+> 4. Receive points for completing the survey 
+> 5. Have to fill in all of the questions for the survey in order to receive the points.
+
+***
+
+## Complete Quizzes
+> **As a User** <br></br>
+> **I want** to be able to complete a quiz<br></br>
+> **So that** I can receive points and experience for completing it.
+
+> **Acceptance Tests**
+> 1. Need to make sure that the user can open a quiz 
+> 2. Answer the questions to the quiz correctly
+> 3. Submit the quiz
+> 4. Gain the points
+> 5. If the user enters incorrect information the user should not receive points for this but will gain experience.
+
+***
+
+## Purchase Items from the Shop
+> **As a User** <br></br>
+> **I want** to be able to buy items from the shop<br></br>
+> **So that** I can receive benefits for the points that I collected.
+
+> **Acceptance Tests**
+> 1. If the user has greater than or equal to the amount of points required for the item
+> 2. They can select the item
+> 3. A pop up appears with a description and the button "Buy"
+> 4. The user can select "Buy" and
+> 5. a pop up appears with "Are you sure?" and 5. the item appears in the users inventory to be used
+
+***
+
+## View Event Information
+> **As a User** <br></br>
+> **I want** to be able to easily navigate to a description of the event<br></br>
+> **So that** I can decide if I want to go to the event.
+
+> **Acceptance Tests**
+> 1. When the user clicks on the event
+> 2. The user is taken to another page where the event info is displayed with the
+> 3. Name 
+> 4. Date and time
+> 5. Place
+> 6. A button that allows them to say "I am here"
+
+***
+
+## Exit a Survey
+> **As a User** <br></br>
+> **I want** to be able to leave a survey, even if I have not completed it<br></br>
+> **So that** I can decide that I don't want to complete the survey.
+
+> **Acceptance Tests**
+> 1. When the user clicks Cancel on the survey or 
+> 2. When the user clicks the back button on the browser
+> 3. The user is allowed to go back to the main page without any consequences
+
+***
+
+## Exit a Quiz
+> **As a User** <br></br>
+> **I want** to be able to leave a quiz, even if I have not completed it<br></br>
+> **So that** I can decide that I don't want to complete the quiz.
+
+> **Acceptance Tests**
+> 1. When the user clicks Cancel on the quiz or 
+> 2. When the user clicks the back button on the browser
+> 3. The user is allowed to go back to the main page without any consequences
+
+***
+
+## View Shop Items
+> **As a User** <br></br>
+> **I want** to be able to view items in the shop<br></br>
+> **So that** I can decide if I want to purchase an item with my points.
+
+> **Acceptance Tests**
+> 1. When the user clicks on "shop" the user can
+> 2. Scroll through the shop items
+> 3. Click on them but
+> 4. Choose not to buy anything
+
+***
+
+## View Event on Google Maps
+> **As a User** <br></br>
+> **I want** to be able to view where the event is on google maps<br></br>
+> **So that** I can find my way to the event.
+
+> **Acceptance Tests**
+> 1. when the user clicks on the google maps button, it redicects it to the google maps app.
+> 2. If not possbile in ios, it then takes them to the even in apple maps
+> 3. The event location is correctly shows the location in google maps/apple maps
+
+***
+
+## Help Option
+> **As a User** <br></br>
+> **I want** to be able to access a help option<br></br>
+> **So that** I can learn more about the app if I forget anything or am using the app for the first time.
+
+> **Acceptance Tests**
+> 1. The help button correctly links them to the page. 
+
+***
+
+## Private Data
+> **As a User** <br></br>
+> **I want** my data to be private and not accessible to other users, unless necessary<br></br>
+> **So that** I can have privacy.
+
+> **Acceptance Tests**
+> 1. Data of the user can only be seen by themselves and not other users.
+> 2. Admins have the ability to view this data 
+
+***
+
+## Different Web Browsers
+> **As a User** <br></br>
+> **I want** to be able to view this app on multiple different web browsers<br></br>
+> **So that** I have compatibility with different phones and web browsers.
+
+> **Acceptance Tests**
+> 1. The information and data scales on most modern mobile web browsers
+
+***
+
+## Mobile Scaling
+> **As a User** <br></br>
+> **I want** to have mobile scaling<br></br>
+> **So that** I can view this app on multiple phones that have different screen sizes.
+
+> **Acceptance Tests**
+> 1. The text is not misaligned or cut off on multiple web browsers
+
+***
+
+## Redeem Prizes
+> **As a User** <br></br>
+> **I want** to be able to successfully redeem my prizes from the vendor<br></br>
+> **So that** I can receive my rewards.
+
+> **Acceptance Tests**
+> 1. Generated codes are not expired.
+> 2. Items that we can redeem are in stock.
+> 3. If something fails, the prize should remain
+
+***
+
+## Refer Other Users
+> **As a User** <br></br>
+> **I want** to be able to refer another user<br></br>
+> **So that** my rewards scale based on the amount of usage my refers use the app.
+
+> **Acceptance Tests**
+> 1. When a new user enters a referral code, the refer and referral is recorded on the backend. 
+
+***
+
+## Daily Login Bonus
+> **As a User** <br></br>
+> **I want** to be able to receive a daily login bonus<br></br>
+> **So that** logging in daily gives benefits.
+
+> **Acceptance Tests**
+
+***
+
+## Complete Challenges
+> **As a User** <br></br>
+> **I want** to be able to complete challenges<br></br>
+> **So that** I can get rewards and experience.
+
+> **Acceptance Tests**
+
+***
+
+## Leaderboards
+> **As a User** <br></br>
+> **I want** to be able to show up on the leaderboards<br></br>
+> **So that** I can see my rank among other users.
+
+> **Acceptance Tests**
+
+***
+
+## View Challenges
+> **As a User** <br></br>
+> **I want** to be able to view completed and in-progress challenges<br></br>
+> **So that** I can see what challenges I'm working towards and finished.
+
+> **Acceptance Tests**
+
+***
+
+## View Items in Inventory
+> **As a User** <br></br>
+> **I want** to be able to view items in my inventory<br></br>
+> **So that** I can see what I have bought that I haven't redeemed.
+
+> **Acceptance Tests**
+
+***
+
+## View Inventory Item Coupon
+> **As a User** <br></br>
+> **I want** to be able to view my items coupons inside my inventory<br></br>
+> **So that** I can show the vendor to receive my prize.
+
+> **Acceptance Tests**
+
+***
+
+## View Transaction Log
+> **As a User** <br></br>
+> **I want** to be able to view my transaction log<br></br>
+> **So that** I can see if my points match up with the amount I earned and spent
+
+> **Acceptance Tests**
+
+***
+
+## Referral Rewards
+> **As a User** <br></br>
+> **I want** to be able to receive referral rewards based on my reefer's engagement<br></br>
+> **So that** I will encourage more new users to use the application.
+
+> **Acceptance Tests**
+
+***
