@@ -1,6 +1,6 @@
 # User
 
-## Authentication
+## US 1.01 - Authentication
 > **As a User** <br></br>
 > **I want** to authenticate with my University of Alberta account<br></br>
 > **So that** I can get access to the app's functionalities.
@@ -10,7 +10,7 @@
 > 2. Input incorrect information and make sure it doesn't allow the user to continue
 
 ***
-## View Tasks
+## US 1.02 - View Tasks
 > **As a User** <br></br>
 > **I want** to be able to see events/surveys/quizzes that are currently going on for the week<br></br>
 > **So that** I can attend theses events if I choose to.
@@ -20,7 +20,7 @@
 
 ***
 
-## View Profile
+## US 1.03 - View Profile
 > **As a User** <br></br>
 > **I want** to be able to view my profile<br></br>
 > **So that** I can see my level, points, my history of attending events, surveys and quizzes.
@@ -32,7 +32,7 @@
 
 ***
 
-## Level Up
+## US 1.04 - Level Up
 > **As a User** <br></br>
 > **I want** to be able to level up<br></br>
 > **So that** I can see my progression throughout the user of the application.
@@ -43,7 +43,7 @@
 
 ***
 
-## Present at an Event
+## US 1.05 - Present at an Event
 > **As a User** <br></br>
 > **I want** to be able to indicate I was present at an event<br></br>
 > **So that** I can receive points and experience for being there.
@@ -55,7 +55,7 @@
 
 ***
 
-## Complete Surveys
+## US 1.06 - Complete Surveys
 > **As a User** <br></br>
 > **I want** to be able to complete a survey<br></br>
 > **So that** I can receive points and experience for completing it.
@@ -69,7 +69,7 @@
 
 ***
 
-## Complete Quizzes
+## US 1.07 - Complete Quizzes
 > **As a User** <br></br>
 > **I want** to be able to complete a quiz<br></br>
 > **So that** I can receive points and experience for completing it.
@@ -83,7 +83,7 @@
 
 ***
 
-## Purchase Items from the Shop
+## US 1.08 - Purchase Items from the Shop
 > **As a User** <br></br>
 > **I want** to be able to buy items from the shop<br></br>
 > **So that** I can receive benefits for the points that I collected.
@@ -97,7 +97,7 @@
 
 ***
 
-## View Event Information
+## US 1.09 - View Event Information
 > **As a User** <br></br>
 > **I want** to be able to easily navigate to a description of the event<br></br>
 > **So that** I can decide if I want to go to the event.
@@ -112,7 +112,7 @@
 
 ***
 
-## Exit a Survey
+## US 1.10 - Exit a Survey
 > **As a User** <br></br>
 > **I want** to be able to leave a survey, even if I have not completed it<br></br>
 > **So that** I can decide that I don't want to complete the survey.
@@ -124,7 +124,7 @@
 
 ***
 
-## Exit a Quiz
+## US 1.11 - Exit a Quiz
 > **As a User** <br></br>
 > **I want** to be able to leave a quiz, even if I have not completed it<br></br>
 > **So that** I can decide that I don't want to complete the quiz.
@@ -136,7 +136,7 @@
 
 ***
 
-## View Shop Items
+## US 1.12 - View Shop Items
 > **As a User** <br></br>
 > **I want** to be able to view items in the shop<br></br>
 > **So that** I can decide if I want to purchase an item with my points.
@@ -149,7 +149,7 @@
 
 ***
 
-## View Event on Google Maps
+## US 1.13 - View Event on Google Maps
 > **As a User** <br></br>
 > **I want** to be able to view where the event is on google maps<br></br>
 > **So that** I can find my way to the event.
@@ -161,7 +161,7 @@
 
 ***
 
-## Help Option
+## US 1.14 - Help Option
 > **As a User** <br></br>
 > **I want** to be able to access a help option<br></br>
 > **So that** I can learn more about the app if I forget anything or am using the app for the first time.
@@ -171,7 +171,7 @@
 
 ***
 
-## Private Data
+## US 1.15 - Private Data
 > **As a User** <br></br>
 > **I want** my data to be private and not accessible to other users, unless necessary<br></br>
 > **So that** I can have privacy.
@@ -182,7 +182,7 @@
 
 ***
 
-## Different Web Browsers
+## US 1.16 - Different Web Browsers
 > **As a User** <br></br>
 > **I want** to be able to view this app on multiple different web browsers<br></br>
 > **So that** I have compatibility with different phones and web browsers.
@@ -192,7 +192,7 @@
 
 ***
 
-## Mobile Scaling
+## US 1.17 - Mobile Scaling
 > **As a User** <br></br>
 > **I want** to have mobile scaling<br></br>
 > **So that** I can view this app on multiple phones that have different screen sizes.
@@ -202,7 +202,7 @@
 
 ***
 
-## Redeem Prizes
+## US 1.18 - Redeem Prizes
 > **As a User** <br></br>
 > **I want** to be able to successfully redeem my prizes from the vendor<br></br>
 > **So that** I can receive my rewards.
@@ -214,7 +214,7 @@
 
 ***
 
-## Refer Other Users
+## US 1.19 - Refer Other Users
 > **As a User** <br></br>
 > **I want** to be able to refer another user<br></br>
 > **So that** my rewards scale based on the amount of usage my refers use the app.
@@ -224,7 +224,7 @@
 
 ***
 
-## Daily Login Bonus
+## US 1.20 - Daily Login Bonus
 > **As a User** <br></br>
 > **I want** to be able to receive a daily login bonus<br></br>
 > **So that** logging in daily gives benefits.
@@ -233,7 +233,7 @@
 
 ***
 
-## Complete Challenges
+## US 1.21 - Complete Challenges
 > **As a User** <br></br>
 > **I want** to be able to complete challenges<br></br>
 > **So that** I can get rewards and experience.
@@ -242,7 +242,7 @@
 
 ***
 
-## Leaderboards
+## US 1.22 - Leaderboards
 > **As a User** <br></br>
 > **I want** to be able to show up on the leaderboards<br></br>
 > **So that** I can see my rank among other users.
@@ -251,7 +251,7 @@
 
 ***
 
-## View Challenges
+## US 1.23 - View Challenges
 > **As a User** <br></br>
 > **I want** to be able to view completed and in-progress challenges<br></br>
 > **So that** I can see what challenges I'm working towards and finished.
@@ -260,7 +260,7 @@
 
 ***
 
-## View Items in Inventory
+## US 1.24 - View Items in Inventory
 > **As a User** <br></br>
 > **I want** to be able to view items in my inventory<br></br>
 > **So that** I can see what I have bought that I haven't redeemed.
@@ -269,7 +269,7 @@
 
 ***
 
-## View Inventory Item Coupon
+## US 1.25 - View Inventory Item Coupon
 > **As a User** <br></br>
 > **I want** to be able to view my items coupons inside my inventory<br></br>
 > **So that** I can show the vendor to receive my prize.
@@ -278,7 +278,7 @@
 
 ***
 
-## View Transaction Log
+## US 1.26 - View Transaction Log
 > **As a User** <br></br>
 > **I want** to be able to view my transaction log<br></br>
 > **So that** I can see if my points match up with the amount I earned and spent
@@ -287,7 +287,7 @@
 
 ***
 
-## Referral Rewards
+## US 1.27 - Referral Rewards
 > **As a User** <br></br>
 > **I want** to be able to receive referral rewards based on my reefer's engagement<br></br>
 > **So that** I will encourage more new users to use the application.
@@ -300,7 +300,7 @@
 
 ***
 
-## Authentication
+## US 2.01 Authentication
 > **As a Admin** <br></br>
 > **I want** to authenticate with my University of Alberta account<br></br>
 > **So that** I can get access to the app's admin functionalities.
@@ -312,7 +312,7 @@
 
 ***
 
-## View Transaction Logs
+## US 2.02 - View Transaction Logs
 > **As a Admin** <br></br>
 > **I want** to be able to view transaction logs<br></br>
 > **So that** I can verify where the points we are awarding are being spent.
@@ -322,7 +322,7 @@
 
 ***
 
-## View List of Quizzes
+## US 2.03 - View List of Quizzes
 > **As a Admin** <br></br>
 > **I want** to be able to view a list of quizzes<br></br>
 > **So that** I can add, delete or modify a quiz.
@@ -332,7 +332,7 @@
 
 ***
 
-## Create Quiz
+## US 2.04 - Create Quiz
 > **As a Admin** <br></br>
 > **I want** to be able to create a quiz<br></br>
 > **So that** it can be distributed for users to complete.
@@ -341,7 +341,7 @@
 
 ***
 
-## Modify Quiz
+## US 2.05 - Modify Quiz
 > **As a Admin** <br></br>
 > **I want** to be able to modify a quiz<br></br>
 > **So that** I can make typo corrections or modify rewards.
@@ -353,7 +353,7 @@
 
 ***
 
-## Delete/End Quiz
+## US 2.06 - Delete/End Quiz
 > **As a Admin** <br></br>
 > **I want** to be able to delete a quiz<br></br>
 > **So that** I can have the option to end it early.
@@ -364,7 +364,7 @@
 
 ***
 
-## View List of Events
+## US 2.07 - View List of Events
 > **As a Admin** <br></br>
 > **I want** to be able to view a list of events<br></br>
 > **So that** I can add, delete or modify an event.
@@ -374,7 +374,7 @@
 
 ***
 
-## Create Event
+## US 2.08 - Create Event
 > **As a Admin** <br></br>
 > **I want** to be able to create an event<br></br>
 > **So that** I can add an event users can attend.
@@ -384,7 +384,7 @@
 
 ***
 
-## Modify Event
+## US 2.09 - Modify Event
 > **As a Admin** <br></br>
 > **I want** to be able to modify an event<br></br>
 > **So that** an event can be modified in case the geolocation input or other information is incorrect.
@@ -394,7 +394,7 @@
 
 ***
 
-## Delete/End Event
+## US 2.10 - Delete/End Event
 > **As a Admin** <br></br>
 > **I want** to be able to delete an event<br></br>
 > **So that** I can have the option to end it early.
@@ -405,7 +405,7 @@
 
 ***
 
-## View List of Surveys
+## US 2.11 - View List of Surveys
 > **As a Admin** <br></br>
 > **I want** to be able to view a list of surveys<br></br>
 > **So that** I can add, delete or modify a survey.
@@ -415,7 +415,7 @@
 
 ***
 
-## Create Survey
+## US 2.12 - Create Survey
 > **As a Admin** <br></br>
 > **I want** to be able to create a survey<br></br>
 > **So that** I can collect information on certain topics.
@@ -426,7 +426,7 @@
 
 ***
 
-## Delete/End Survey
+## US 2.13 - Delete/End Survey
 > **As a Admin** <br></br>
 > **I want** to be able to delete a survey<br></br>
 > **So that** I can have the option to end it early.
@@ -438,7 +438,7 @@
 
 ***
 
-## Search Users
+## US 2.14 - Search Users
 > **As a Admin** <br></br>
 > **I want** to be able to search for a user<br></br>
 > **So that** I can view information on the user such as their level, points, and event history.
@@ -449,7 +449,7 @@
 
 ***
 
-## Award Users
+## US 2.15 - Award Users
 > **As a Admin** <br></br>
 > **I want** to be able to give points to a user<br></br>
 > **So that** I can give a user points.
@@ -459,7 +459,7 @@
 
 ***
 
-## Remove Points from Users
+## US 2.16 - Remove Points from Users
 > **As a Admin** <br></br>
 > **I want** to be able to remove points from a user<br></br>
 > **So that** I can adjust a users points if they were found exploiting a bug.
@@ -469,7 +469,7 @@
 
 ***
 
-## View Quiz Statistics
+## US 2.17 - View Quiz Statistics
 > **As a Admin** <br></br>
 > **I want** to be able to view statistics about quizzes<br></br>
 > **So that** I can see what users get incorrect.
@@ -479,7 +479,7 @@
 
 ***
 
-## View Survey Statistics
+## US 2.18 - View Survey Statistics
 > **As a Admin** <br></br>
 > **I want** to be able to view survey results<br></br>
 > **So that** I can see the responses and statistics about surveys.
@@ -489,7 +489,7 @@
 
 ***
 
-## Secure API Transactions
+## US 2.19 - Secure API Transactions
 > **As a Admin** <br></br>
 > **I want** to be able to link to a secure api endpoint to get and create transactions<br></br>
 > **So that** I can have an external system, such as a POS, create transactions.
@@ -502,7 +502,7 @@
 
 ***
 
-## Secure API Queries
+## US 2.20 - Secure API Queries
 > **As a Admin** <br></br>
 > **I want** to be able to link to a secure api endpoint to query users point balance<br></br>
 > **So that** I can have an external system respond differently, according to the users point balance.
@@ -513,7 +513,7 @@
 
 ***
 
-## Create Challenges
+## US 2.21 - Create Challenges
 > **As a Admin** <br></br>
 > **I want** to be able to create challenges<br></br>
 > **So that** users have more opportunities to get points and experience while keeping them engaged.
@@ -522,7 +522,7 @@
 
 ***
 
-## Edit Challenges
+## US 2.22 - Edit Challenges
 > **As a Admin** <br></br>
 > **I want** to be able to modify existing challenges<br></br>
 > **So that** if the wording is misleading or spelled incorrectly, could be modified.
@@ -531,7 +531,7 @@
 
 ***
 
-## View List of Challenges
+## US 2.23 - View List of Challenges
 > **As a Admin** <br></br>
 > **I want** to be able to view a list of existing challenges<br></br>
 > **So that** I can see what challenges exist.
@@ -540,7 +540,7 @@
 
 ***
 
-## Give Admin Privileges
+## US 2.24 - Give Admin Privileges
 > **As a Admin** <br></br>
 > **I want** to be able to give an email administrator privileges<br></br>
 > **So that** I can give access to another individual to manage the administrator aspect of the application.
