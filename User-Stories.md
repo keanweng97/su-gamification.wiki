@@ -295,3 +295,256 @@
 > **Acceptance Tests**
 
 ***
+
+# Admin
+
+***
+
+## Authentication
+> **As a Admin** <br></br>
+> **I want** to authenticate with my University of Alberta account<br></br>
+> **So that** I can get access to the app's admin functionalities.
+
+> **Acceptance Tests**
+> 1. Login as admin with correct information
+> 2. Input incorrect information and make sure it doesn't allow the user/admin to continue. 
+> 3. The administrator has the correct page and privileges' 
+
+***
+
+## View Transaction Logs
+> **As a Admin** <br></br>
+> **I want** to be able to view transaction logs<br></br>
+> **So that** I can verify where the points we are awarding are being spent.
+
+> **Acceptance Tests**
+> 1. Make transaction on a user and verify it appears in the logs
+
+***
+
+## View List of Quizzes
+> **As a Admin** <br></br>
+> **I want** to be able to view a list of quizzes<br></br>
+> **So that** I can add, delete or modify a quiz.
+
+> **Acceptance Tests**
+> 1. The drop down menu must have the button for the quizes option 
+
+***
+
+## Create Quiz
+> **As a Admin** <br></br>
+> **I want** to be able to create a quiz<br></br>
+> **So that** it can be distributed for users to complete.
+
+> **Acceptance Tests**
+
+***
+
+## Modify Quiz
+> **As a Admin** <br></br>
+> **I want** to be able to modify a quiz<br></br>
+> **So that** I can make typo corrections or modify rewards.
+
+> **Acceptance Tests**
+> 1. clicking on the quiz opens up the correct page.
+> 2. The quiz is modified on the admin side
+> 3. The quiz is changed on the user side
+
+***
+
+## Delete/End Quiz
+> **As a Admin** <br></br>
+> **I want** to be able to delete a quiz<br></br>
+> **So that** I can have the option to end it early.
+
+> **Acceptance Tests**
+> 1. The quiz is removed from the admin page
+> 2. the quiz is not viewable by users
+
+***
+
+## View List of Events
+> **As a Admin** <br></br>
+> **I want** to be able to view a list of events<br></br>
+> **So that** I can add, delete or modify an event.
+
+> **Acceptance Tests**
+> 1. Clicking on the drop down menu works, and the button to the events page is there and also is functioning
+
+***
+
+## Create Event
+> **As a Admin** <br></br>
+> **I want** to be able to create an event<br></br>
+> **So that** I can add an event users can attend.
+
+> **Acceptance Tests**
+> 1. The event in its entirety is viewable by admins, and users. Users can participate in events. Geolocation is activated for the event. 
+
+***
+
+## Modify Event
+> **As a Admin** <br></br>
+> **I want** to be able to modify an event<br></br>
+> **So that** an event can be modified in case the geolocation input or other information is incorrect.
+
+> **Acceptance Tests**
+> 1. The updated event is refreshed and viewable by both admins and users
+
+***
+
+## Delete/End Event
+> **As a Admin** <br></br>
+> **I want** to be able to delete an event<br></br>
+> **So that** I can have the option to end it early.
+
+> **Acceptance Tests**
+> 1. The event is not viewable by users who have not completed the event. 
+> 2. The event is in the history of users who have completed the event. 
+
+***
+
+## View List of Surveys
+> **As a Admin** <br></br>
+> **I want** to be able to view a list of surveys<br></br>
+> **So that** I can add, delete or modify a survey.
+
+> **Acceptance Tests**
+> 1. Clicking on the drop down menu works, and the button to the events page is there and also is functioning
+
+***
+
+## Create Survey
+> **As a Admin** <br></br>
+> **I want** to be able to create a survey<br></br>
+> **So that** I can collect information on certain topics.
+
+> **Acceptance Tests**
+> 1. The survey is viewable by users. 
+> 2. Completed surveys are complete
+
+***
+
+## Delete/End Survey
+> **As a Admin** <br></br>
+> **I want** to be able to delete a survey<br></br>
+> **So that** I can have the option to end it early.
+
+> **Acceptance Tests**
+> 1. The survey is not viewable by users who have not completed the survey. 
+> 2. The survey is viewable in the history of users that have completed the survey. 
+> 3. Data recieved from the surveys are retained and not deleted.
+
+***
+
+## Search Users
+> **As a Admin** <br></br>
+> **I want** to be able to search for a user<br></br>
+> **So that** I can view information on the user such as their level, points, and event history.
+
+> **Acceptance Tests**
+> 1. The search function must be functioning (ie, not ommit users, not have users that are not relevant to the search key) 
+> 2. The user information shown is correct and links to a more detailed information page
+
+***
+
+## Award Users
+> **As a Admin** <br></br>
+> **I want** to be able to give points to a user<br></br>
+> **So that** I can give a user points.
+
+> **Acceptance Tests**
+> 1. The new value is correctly changed both from the perspective of the admin, and the user
+
+***
+
+## Remove Points from Users
+> **As a Admin** <br></br>
+> **I want** to be able to remove points from a user<br></br>
+> **So that** I can adjust a users points if they were found exploiting a bug.
+
+> **Acceptance Tests**
+> 1. The new value is correctly changed both from the perspective of the admin, and the user
+
+***
+
+## View Quiz Statistics
+> **As a Admin** <br></br>
+> **I want** to be able to view statistics about quizzes<br></br>
+> **So that** I can see what users get incorrect.
+
+> **Acceptance Tests**
+> 1. There is a correct ammount of data in proportion to the number of users that completed the quiz. 
+
+***
+
+## View Survey Statistics
+> **As a Admin** <br></br>
+> **I want** to be able to view survey results<br></br>
+> **So that** I can see the responses and statistics about surveys.
+
+> **Acceptance Tests**
+> 1. Surveys are complete (no missing data) 
+
+***
+
+## Secure API Transactions
+> **As a Admin** <br></br>
+> **I want** to be able to link to a secure api endpoint to get and create transactions<br></br>
+> **So that** I can have an external system, such as a POS, create transactions.
+
+> **Acceptance Tests**
+> 1. Given an authorized client, a transaction for item xxxx, and a user with xxxx in their inventory, When the client posts to the endpoint, then a transaction for xxxx is made and the user's xxxx is marked 'redeemed.' 
+> 2. Given an authorized client, a transaction for item xxxx, and a user who has already redeemed xxxx, When the client posts to the endpoint, then the transaction is denied and the endpoint responds with "xxxx already redeemed"
+> 3. Given an unauthorized client, when the client posts to or requests history from the endpoint, then the request is denied and the endpoint responds with "Unauthorized"
+> 4. Given an authorized client and a user with two transactions, when the client requests the users transaction history, then the endpoint responds with a list containing the two transactions.
+
+***
+
+## Secure API Queries
+> **As a Admin** <br></br>
+> **I want** to be able to link to a secure api endpoint to query users point balance<br></br>
+> **So that** I can have an external system respond differently, according to the users point balance.
+
+> **Acceptance Tests**
+> 1. Given an authorized client and a user with a balance of 150 points, when the client requests the users balance, then the endpoint responds with "150 points".
+> 2. Given an unauthorized client, when the client requests a users balance, the request is denied and the endpoint responds with "Unauthorized"
+
+***
+
+## Create Challenges
+> **As a Admin** <br></br>
+> **I want** to be able to create challenges<br></br>
+> **So that** users have more opportunities to get points and experience while keeping them engaged.
+
+> **Acceptance Tests**
+
+***
+
+## Edit Challenges
+> **As a Admin** <br></br>
+> **I want** to be able to modify existing challenges<br></br>
+> **So that** if the wording is misleading or spelled incorrectly, could be modified.
+
+> **Acceptance Tests**
+
+***
+
+## View List of Challenges
+> **As a Admin** <br></br>
+> **I want** to be able to view a list of existing challenges<br></br>
+> **So that** I can see what challenges exist.
+
+> **Acceptance Tests**
+
+***
+
+## Give Admin Privileges
+> **As a Admin** <br></br>
+> **I want** to be able to give an email administrator privileges<br></br>
+> **So that** I can give access to another individual to manage the administrator aspect of the application.
+
+> **Acceptance Tests**
+
+***
