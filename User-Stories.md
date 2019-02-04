@@ -1,3 +1,5 @@
+# User
+
 ## Authentication
 > **As a User** <br></br>
 > **I want** to authenticate with my University of Alberta account<br></br>
