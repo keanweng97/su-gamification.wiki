@@ -85,7 +85,7 @@
 
 ***
 
-## Use Case 4. Complete a Survey / Level up
+## Use Case 4. Complete a Survey
 
 `Related to user story :` 1.04  & 1.06
 
