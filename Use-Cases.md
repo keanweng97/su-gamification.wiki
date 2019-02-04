@@ -503,6 +503,7 @@
 3.2.2 System remains on profile page
 
 ***
+
 ## Use Case 19. View Transaction Logs
 
 `Related to user story :` 1.29
@@ -528,6 +529,49 @@
 4. No transactions have been made<br></br>
 1.1 System displays empty page <br></br>
 1.2 System remains on transaction page 
+
+***
+
+## Use Case 20. User Referral
+
+`Related to user story :` 1.21 and 1.27
+
+`Actors:` User
+
+`Description:` Allow a user to refer another user.
+
+`Trigger:` Other user inputs referral code from user during first time login.
+
+`Precondition:` Other user hasn't logged in before.
+
+`Postcondition:` User receives benefits for continuous used of app from other user.
+
+`Basic flow:`
+1. User shares refer code with other user.
+2. Other user enters email on login page and clicks login
+3. System redirects other user to university login site
+4. Other user enters email and password and clicks login
+5. System verifies login info
+6. System directs user to homepage
+7. System displays messages asking for referral code.
+8. Other user inputs referral code.
+9. System verifies referral code is valid.
+
+`Exceptions:`
+2. If email not associated with ualberta domain <br></br>
+2.1 System displays error <br></br>
+2.2 System remains on login page
+
+4. There is no account with the provided login info <br></br>
+4.1 System displays error <br></br>
+4.2 System remains on authentication page
+
+8. Other user closes referral code input <br></br>
+8.1 System directs other user to homepage.
+
+9. Other user inputs invalid referral code <br></br>
+9.1 System displays message saying invalid referral code. <br></br>
+9.2 System displays input referral code again.
 
 ***
 
