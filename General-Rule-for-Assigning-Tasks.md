@@ -14,3 +14,5 @@ Here are the general rules for assigning tasks on the team:
 
 * Chase Buhler
 * James Jewitt
+
+(Subject to change throughout the semester as needed - will update if this changes.)
