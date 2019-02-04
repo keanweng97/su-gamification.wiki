@@ -534,7 +534,7 @@
 
 ## Use Case 20. User Referral
 
-`Related to user story :` 1.21 and 1.27
+`Related to user story :` 1.19 and 1.27
 
 `Actors:` User
 
