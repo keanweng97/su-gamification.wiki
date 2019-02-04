@@ -1021,3 +1021,59 @@
 
 ***
 
+## 19. Search for User
+
+`Actors:` Admin
+
+`Description:` Let the admin search for user
+
+`Trigger:` Admin clicks on Search User on drop down menu option
+
+`Precondition:` Admin is on search user page
+
+`Postcondition:` Desired user information displayed on screen
+
+`Basic flow:`
+1. Admin clicks on search user from dropdown
+2. System retrieves the list of all the users as well as a search bar   
+3. Admin enters the user's name or email address
+4. System retrieves results and displays on screen
+
+`Exceptions:`
+
+4. No email within system database <br></br>
+4.1 Displays empty list and stays on search user page
+
+***
+
+## 20. Admins remove or add points to User
+
+`Actors:` Admin
+
+`Description:` Let the admin add or remove points from user
+
+`Trigger:` Admin clicks edit button 
+
+`Precondition:` Desired User information is on Search user Page
+
+`Postcondition:` Desired user information is updated with new points balance
+
+`Basic flow:`
+1. Admin clicks on search user from dropdown
+2. System retrieves the list of all the users as well as a search bar   
+3. Admin enters the user's name or email address
+4. System retrieves results and displays on screen
+5. Admin selects edit option 
+6. System displays information with add or remove points option as well as quantity to add or remove
+7. Admin selects desired options
+8. System Updates database with new points balance
+
+`Exceptions:`
+
+4. No email within system database <br></br>
+4.1 Displays empty list and stays on search user page
+
+6. User has insufficient points to be removed <br></br>
+6.1 Sets the user's points to zero and returns to Basic flow: 4
+
+***
