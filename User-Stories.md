@@ -548,3 +548,12 @@
 > **Acceptance Tests**
 
 ***
+
+## US 2.25 - Edit Help Page
+> **As a Admin** <br></br>
+> **I want** to be able to edit the help page<br></br>
+> **So that** I can keep help/contact page to be up to date.
+
+> **Acceptance Tests**
+
+***
