@@ -629,6 +629,27 @@
 
 ***
 
+## Use Case 18. Receieve Daily Logini
+
+`Related to user story :` 
+
+`Actors:` User
+
+`Description:` Allow a user to get daily login reward
+
+`Trigger:` User Logs in
+
+`Precondition:` User did not receive daily login reward
+
+`Postcondition:`  User is receives daily login reward
+
+`Basic flow:`
+1. User logs in and is authenticated (Use Case 1)
+2. System pop-up message displaying daily login reward received 
+3. User goes to profile and verifies daily login reward has been received (gain more exp)
+
+***
+
 # Admin
 
 ***
