@@ -575,7 +575,7 @@
 
 ***
 
-## Use Case 18. View Referrals
+## Use Case 21. View Referrals
 
 `Related to user story :` 
 
@@ -602,7 +602,7 @@
 
 ***
 
-## Use Case 18. Enter Referral email address
+## Use Case 22. Enter Referral email address
 
 `Related to user story :` 
 
@@ -629,7 +629,7 @@
 
 ***
 
-## Use Case 18. Receieve Daily Logini
+## Use Case 23. Receieve Daily Login
 
 `Related to user story :` 
 
