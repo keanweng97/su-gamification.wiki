@@ -198,7 +198,7 @@
 3. User clicks confirmation button
 4. System determines if user has sufficient points
 5. System confirms purchase
-6. System decreases quantity of item and sends coupon to users inventory
+6. System decreases quantity of item and sends coupon to users Redeemal
 
 `Exceptions:`
 
@@ -356,7 +356,7 @@
 1. User clicks on help on drop down
 2. System redirects them to help page and displays information for help/contact
 ***
-## Use Case 14. View Inventory
+## Use Case 14. View Redeemables
 
 `Related to user story :` 1.18
 
@@ -364,7 +364,7 @@
 
 `Description:` Allow a user to see their unredeemed items they have bought.
 
-`Trigger:` Inventory tab was clicked on the drop-down menu.
+`Trigger:` Redeemables tab was clicked on the drop-down menu.
 
 `Precondition:` User is logged in
 
@@ -373,14 +373,14 @@
 `Basic flow:`
 1. User clicks drop-down menu
 2. System displays drop-down menu options
-3. User clicks on inventory tab
-4. System retrieves details about users inventory from database
-5. System directs user to a new page with users inventory details.
+3. User clicks on Redeemable tab
+4. System retrieves details about users redeemable from database
+5. System directs user to a new page with users redeemable details.
 
 `Exceptions:`
-4. Inventory is empty<br></br>
-3.1.1 System displays message saying inventory is currently empty<br></br>
-3.2.1 System remains on Inventory page
+4. Redeemable is empty<br></br>
+3.1.1 System displays message saying Redeemable is currently empty<br></br>
+3.2.1 System remains on Redeemable page
 
 ***
 ## Use Case 15. View coupon
@@ -393,7 +393,7 @@
 
 `Trigger:` Item was clicked
 
-`Precondition:` User is on inventory page, items exists
+`Precondition:` User is on Redeemable page, items exists
 
 `Postcondition:`
 
@@ -406,7 +406,7 @@
 
 1. No items exists <br></br>
 1.1 System displays message saying no items redeemable <br></br>
-1.2 System stays on inventory page
+1.2 System stays on Redeemable page
 
 ***
 
