@@ -2,7 +2,7 @@
 
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
 <br />
-This screen allows the user to login to the application via their university account.
+- This screen allows the user/admin to login to the application via their university account.
 <br />
 
 # Authentication page
@@ -10,22 +10,27 @@ This screen allows the user to login to the application via their university acc
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
 <br />
-This screen brings the user to the university login for authentication.
+- This screen brings the user/admin to the university login for authentication.
+<br />
 
 # User pages
 
 ## User Home
 <hr />
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/UserReferral.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/DailyLogin.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
 <br />
-This is the main page of the application which allows the user to select events, quizzes, and surveys to complete for points and experience.
+- This is the main page of the application which allows the user to select events, quizzes, and surveys to complete for points and experience. <br></br>
+- If this is the first time the user logged in, they will be prompted with a message asking if they have a referral code. <br></br>
+- First login everyday will popup with a daily login message.
 <br />
 
 ## Event Info
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/eventInfo.png" width=150></img>
 <br />
-Clicking on an event will bring the user to a new page containing more information on the event.
+- Clicking on an event will bring the user to a new page containing more information on the event.
 <br />
 
 
@@ -33,56 +38,88 @@ Clicking on an event will bring the user to a new page containing more informati
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/googleApi.png" width=150></img>
 <br />
-Clicking on the map icon on the event page will open up location of the event on google maps.
+- Clicking on the map icon on the event page will open up location of the event on google maps.
 <br />
 
 ## Survey
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Survey.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Survey2.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/SurveyCompletion.png" width=150></img>
 <br />
-Clicking on a survey will bring the user to a new page with a survey the user can fill out for points.
+- Clicking on a survey will bring the user to a new page with a survey the user can fill out for points.
 <br />
 
 ## Quiz
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Quiz.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/QuizPass.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/QuizFail.png" width=150></img>
 <br />
-Clicking on a quiz will bring the user to a new page with a quiz the user can fill out and depending if the user gets all the questions correct, gain points..
+- Clicking on a quiz will bring the user to a new page where they can answer questions to get points and experience. <br></br>
+- If they get all the questions right, they get points and experience. <br></br>
+- If they get some questions incorrect, they only get experience. 
 <br />
 
-## Drop-down Menu
+## User Drop-down Menu
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
 <br />
-Clicking the drop-down menu at the top right of the application will bring up a menu which allows the user to switch between pages.
+- Clicking the drop-down menu at the top right of the application will bring up a menu which allows the user to switch between pages.
 <br />
 
 ## Profile
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Profile.png" width=150></img>
 <br />
-Clicking the profile tab on the drop-down menu will bring the user to a page containing statistics on the user.
+- Clicking the profile tab on the drop-down menu will bring the user to a page containing statistics on the user, as well as challenges they have completed or are in-progress.
 <br />
 
 ## Transactions
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/TransactionLog.png" width=150></img>
 <br />
-Clicking the transaction tab on the drop-down menu will bring the user to a page showing the point history of the user.
+- Clicking the transaction tab on the drop-down menu will bring the user to a page showing the point history of the user.
 <br />
 
 ## Shop
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Shop.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/ShopConfirm.png" width=150></img>
 <br />
-Clicking the shop tab on the drop-down menu will bring the user to a page containing items purchasable with points earned in the application.
+- Clicking the shop tab on the drop-down menu will bring the user to a page containing items purchasable with points earned in the application. <br></br>
+- Clicking on an item will display a message asking the user if they would like to purchase the item.
 <br />
 
-## Inventory
+## Redeemables
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Inventory.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Redeemables.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/RedeemablesPopup.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/RedeemablesPopup2.png" width=150></img>
 <br />
-Clicking the inventory tab on the drop-down menu will bring the user to a page containing items the users have purchased and unclaimed.
+- Clicking the redeemables tab on the drop-down menu will bring the user to a page containing items the users have purchased and unclaimed. <br></br>
+- Clicking on an item in the redeemable tab will prompt the user if they would like to redeem it, after confirmation it will display a valid barcode to be scanned.
+<br />
+
+## Leaderboard
+<hr />
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Leaderboards.png" width=150></img>
+<br />
+- Clicking on the leaderboard tab on the drop-down menu will bring the user to a page displaying the top users who finished the most challenges.
+<br />
+
+## Referrals
+<hr />
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Referrals.png" width=150></img>
+<br />
+- Clicking on the referrals tab on the drop-down menu will bring the user to a page displaying the users they have referred.
+<br />
+
+## Help
+<hr />
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/UserHelp.png" width=150></img>
+<br />
+- Clicking on the help tab on the drop-down menu will bring the user to a page displaying ways of contacting support in the application.
 <br />
 
 # Admin pages
@@ -94,65 +131,74 @@ Clicking the inventory tab on the drop-down menu will bring the user to a page c
 Clicking the drop-down menu at the top right of the application will bring up a menu which allows the admin to switch between pages.
 <br />
 
-## Admin Events
+## Admin Event Panels
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEvents.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEventDetails1.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEventDetails2.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEventDetails3.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEventDeleteConfirm.png" width=150></img>
 <br />
-Clicking the events tab on the drop-down menu will bring the admin to a page containing exisiting events which they can add new event, edit existing events or delete events.
-<br />
-
-## Admin Event Edit
-<hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEditEvent.png" width=150></img>
-<br />
-Clicking on the pencil icon on the top right corner of an event will bring the admin to an existing events page which they can edit.
-<br />
-
-## Admin Event Add
-<hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminAddEvent.png" width=150></img>
-<br />
-Clicking on the plus icon on the bottom right of the events page will bring the admin to a new page where the admin can add a new event.
+- Admins can add events by clicking the bottom right plus button which will pop-up displays one at a time to fill out required information. At the end it will display the event page and ask for confirmation. <br></br>
+- Clicking on the pencil icon will allow the admin to edit event information, which is similar to the add event displays but with the info already filled in. <br></br>
+- Clicking on the close button (x) will prompt the admin for confirmation for deleting/ending the event.
 <br />
 
-## Admin Quiz
+## Admin Quiz Panels
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminQuiz.png" width=150></img>
-<br />
-Clicking the quizzes tab on the drop-down menu will bring the admin to a page containing existing quizzes which they can either delete or add new quizzes.
-<br />
-
-## Admin Quiz Add
-<hr />
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminQuizDetails.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminAddQuiz.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminQuizDeleteConfirm.png" width=150></img>
 <br />
-Clicking on the plus icon on the bottom right of the quizzes page will bring the admin to a new page where they can add a new quiz.
+- Clicking on the quizzes tab on the drop-down menu will bring the admin to a page displaying existing quizzes. <br></br>
+- Admins can add quizzes by clicking the bottom right plus button which will pop-up a display prompting for info. It will then take you to a new page allowing the admin to add questions. <br></br>
+- Clicking on the pencil icon will allow the admin to edit quiz information, which is similar to the add quiz displays but with the info already filled in. It will then direct the admin to the questions page where they can also edit the questions. <br></br>
+- Clicking on the close button (x) will prompt the admin for confirmation for deleting/ending the quiz.
 <br />
 
-## Admin Survey
+## Admin Survey Panels
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminSurvey.png" width=150></img>
-<br />
-Clicking the surveys tab on the drop-down menu will bring the admin to a page containing existing surveys which they can either delete or add new surveys.
-<br />
-
-## Admin Survey Add
-<hr />
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminSurveyDetails.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminAddSurvey.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminSurveyDeleteConfirm.png" width=150></img>
 <br />
-Clicking on the plus icon on the bottom right of the surveys page will bring the admin to a new page where they can add a new survey.
+- Clicking on the surveys tab on the drop-down menu will bring the admin to a page displaying existing surveys. <br></br>
+- Admins can add surveys by clicking the bottom right plus button which will pop-up a display prompting for info. It will then take you to a new page allowing the admin to add questions. <br></br>
+- Clicking on the pencil icon will allow the admin to edit survey information, which is similar to the add survey displays but with the info already filled in. It will then direct the admin to the questions page where they can also edit the questions. <br></br>
+- Clicking on the close button (x) will prompt the admin for confirmation for deleting/ending the survey.
 <br />
 
-## User Activity
+## Admin Challenges Panels
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminUserActivity.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminChallenges.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminChallengeDetails1.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminChallengeDetails2.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminDeleteChallengeConfirm.png" width=150></img>
 <br />
-Clicking the users activity tab on the drop-down menu will bring the admin to a page containing data on the usage of the app by unique users throughout the semesters.
+- Clicking on the challenges tab on the drop-down menu will bring the admin to a page displaying existing challenges.
+ <br></br>
+- Admins can add challenges by clicking the bottom right plus button which will pop-up a display prompting for info. If its an event specific challenge they can be linked to the event. <br></br>
+- Clicking on the pencil icon will allow the admin to edit challenge information, which is similar to the add challenge displays but with the info already filled in. <br></br>
+- Clicking on the close button (x) will prompt the admin for confirmation for deleting/ending the challenge (Time limited challenges). 
 <br />
 
 ## User Statistics
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminStats.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminUserActivity.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEventStatistics.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminShopStatistics.png" width=150></img>
 <br />
-Clicking the shops statistics tab on the drop-down menu will bring the admin to a page containing data on the numbers of purchases of items in the shop by users.
+- Clicking on the user/event/shop statistics tab on the drop-down menu will bring the admin to a page displaying statistics on the specified page.
+<br />
+
+## Search User
+<hr />
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminSearchUser2.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminSearchUser.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEditUserPoints.png" width=150></img>
+<br />
+- Clicking on the search user tab on the drop-down menu will bring the admin to a page where the user can search for users. <br></br>
+- The admin can then add or remove points from users.
 <br />
