@@ -575,6 +575,60 @@
 
 ***
 
+## Use Case 18. View Referrals
+
+`Related to user story :` 
+
+`Actors:` User
+
+`Description:` Allow a user to see Referrals
+
+`Trigger:` 
+
+`Precondition:` User is on any page that isn't Referrals
+
+`Postcondition:`  User is on Referrals page and is able to view the Referrals
+
+`Basic flow:`
+1. User clicks drop-down menu
+2. System displays drop-down menu options
+3. User clicks on Referrals tab
+4. System retrieves details about users Referrals from database and displays on screen
+
+`Exceptions:`
+
+4. User has no referrals <br></br>
+4.1 System displays empty list on Referrals page <br></br>
+
+***
+
+## Use Case 18. Enter Referral email address
+
+`Related to user story :` 
+
+`Actors:` User
+
+`Description:` Allow a user enter email address of individual who referred them
+
+`Trigger:` 
+
+`Precondition:` User is not being referred
+
+`Postcondition:`  User is referred
+
+`Basic flow:`
+1. User logs in and is authenticated (Use Case 1)
+2. System pop-up asking for email of individual who referred them
+3. User enters email
+4. System stores use as a referee for the person who referred them
+
+`Exceptions:`
+
+2. User enters invalid email address <br></br>
+2.1 System displays message indicating invalid email address, stays on screen <br></br>
+
+***
+
 # Admin
 
 ***
