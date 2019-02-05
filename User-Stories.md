@@ -93,7 +93,7 @@
 > 2. They can select the item
 > 3. A pop up appears with a description and the button "Buy"
 > 4. The user can select "Buy" and
-> 5. a pop up appears with "Are you sure?" and 5. the item appears in the users inventory to be used
+> 5. a pop up appears with "Are you sure?" and 5. the item appears in the users Redeemable to be used
 
 ***
 
@@ -518,7 +518,7 @@
 > **So that** I can have an external system, such as a POS, create transactions.
 
 > **Acceptance Tests**
-> 1. Given an authorized client, a transaction for item xxxx, and a user with xxxx in their inventory, When the client posts to the endpoint, then a transaction for xxxx is made and the user's xxxx is marked 'redeemed.' 
+> 1. Given an authorized client, a transaction for item xxxx, and a user with xxxx in their Redeemable, When the client posts to the endpoint, then a transaction for xxxx is made and the user's xxxx is marked 'redeemed.' 
 > 2. Given an authorized client, a transaction for item xxxx, and a user who has already redeemed xxxx, When the client posts to the endpoint, then the transaction is denied and the endpoint responds with "xxxx already redeemed"
 > 3. Given an unauthorized client, when the client posts to or requests history from the endpoint, then the request is denied and the endpoint responds with "Unauthorized"
 > 4. Given an authorized client and a user with two transactions, when the client requests the users transaction history, then the endpoint responds with a list containing the two transactions.
@@ -580,3 +580,12 @@
 > **Acceptance Tests**
 
 ***
+## US 2.26 - Modify Surveys
+> **As a Admin** <br></br>
+> **I want** to be able to modify a survey <br></br>
+> **So that** I can make typo corrections or modify rewards.
+
+> **Acceptance Tests**
+> 1. clicking on the survey opens up the correct page.
+> 2. The survey is modified on the admin side
+> 3. The survey is changed on the user side
