@@ -577,7 +577,7 @@
 
 ## Use Case 21. View Referrals
 
-`Related to user story :` 
+`Related to user story :` US 1.27
 
 `Actors:` User
 
@@ -604,7 +604,7 @@
 
 ## Use Case 22. Enter Referral email address
 
-`Related to user story :` 
+`Related to user story :` US 1.21
 
 `Actors:` User
 
@@ -631,7 +631,7 @@
 
 ## Use Case 23. Receieve Daily Login
 
-`Related to user story :` 
+`Related to user story :` US 1.22
 
 `Actors:` User
 
@@ -656,6 +656,7 @@
 
 ## 1. Authentication
 
+`Related to user story :` US 2.01
 `Actors:` Admin
 
 `Description:` Let the admin log in through their ualberta account.
@@ -686,6 +687,8 @@
 
 ## 2. View Events
 
+`Related to user story :` US 2.07
+
 `Actors:` Admin
 
 `Description:` Let the admin see a list of ongoing events.
@@ -712,6 +715,8 @@
 ***
 
 ## 3. View Quizzes
+
+`Related to user story :` US 2.03
 
 `Actors:` Admin
 
@@ -740,6 +745,8 @@
 
 ## 4. View Surveys
 
+`Related to user story :` US 2.11
+
 `Actors:` Admin
 
 `Description:` Let the admin see a list of ongoing surveys.
@@ -766,6 +773,8 @@
 ***
 
 ## 5. Add Events
+
+`Related to user story :` US 2.08
 
 `Actors:` Admin
 
@@ -794,6 +803,8 @@
 
 ## 6. Add Quizzes
 
+`Related to user story :` US 2.04
+
 `Actors:` Admin
 
 `Description:` Let the admin add new quizzes.
@@ -821,6 +832,8 @@
 
 ## 7. Add Surveys
 
+`Related to user story :` US 2.12
+
 `Actors:` Admin
 
 `Description:` Let the admin add new surveys.
@@ -847,6 +860,8 @@
 ***
 
 ## 8. Edit Events
+
+`Related to user story :` US 2.09
 
 `Actors:` Admin
 
@@ -876,6 +891,8 @@
 
 ## 9. Edit Quizzes
 
+`Related to user story :` US 2.05
+
 `Actors:` Admin
 
 `Description:` Let the admin edit existing quizzes.
@@ -903,6 +920,8 @@
 ***
 
 ## 10. Edit Surveys
+
+`Related to user story :` US 2.26
 
 `Actors:` Admin
 
@@ -932,6 +951,8 @@
 
 ## 11. Delete/End Events
 
+`Related to user story :` US 2.10
+
 `Actors:` Admin
 
 `Description:` Let the admin end an Event.
@@ -957,6 +978,8 @@
 ***
 
 ## 12. Delete/End Quiz
+
+`Related to user story :` US 2.06
 
 `Actors:` Admin
 
@@ -984,6 +1007,8 @@
 
 ## 13. Delete/End Survey
 
+`Related to user story :` US 2.13
+
 `Actors:` Admin
 
 `Description:` Let the admin end a Survey.
@@ -1009,6 +1034,8 @@
 ***
 
 ## 14. View Challenges
+
+`Related to user story :` US 2.23
 
 `Actors:` Admin
 
@@ -1037,6 +1064,8 @@
 
 ## 15. Add Challenges
 
+`Related to user story :` US 2.21
+
 `Actors:` Admin
 
 `Description:` Let the admin add new challenges.
@@ -1063,6 +1092,8 @@
 ***
 
 ## 16. Edit Challenges
+
+`Related to user story :` US 2.22
 
 `Actors:` Admin
 
@@ -1092,6 +1123,8 @@
 
 ## 17. View Transaction Logs
 
+`Related to user story :` US 2.02
+
 `Actors:` Admin
 
 `Description:` Let the admin view where the points are being spent
@@ -1114,6 +1147,8 @@
 ***
 
 ## 18. View Statistics Page
+
+`Related to user story :` US 2.17
 
 `Actors:` Admin
 
@@ -1142,6 +1177,8 @@
 
 ## 19. Search for User
 
+`Related to user story :` US 2.14
+
 `Actors:` Admin
 
 `Description:` Let the admin search for user
@@ -1166,6 +1203,8 @@
 ***
 
 ## 20. Admins remove or add points to User
+
+`Related to user story :` US 2.15  & 2.16
 
 `Actors:` Admin
 
