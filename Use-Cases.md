@@ -657,6 +657,7 @@
 ## 1. Authentication
 
 `Related to user story :` US 2.01
+
 `Actors:` Admin
 
 `Description:` Let the admin log in through their ualberta account.
