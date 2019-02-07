@@ -226,19 +226,7 @@
 
 ***
 
-## US 1.20 - Redeem Prizes
-> **As a User** <br></br>
-> **I want** to be able to successfully redeem my prizes from the vendor<br></br>
-> **So that** I can receive my rewards.
-
-> **Acceptance Tests**
-> 1. Generated codes are not expired.
-> 2. Items that we can redeem are in stock.
-> 3. If something fails, the prize should remain
-
-***
-
-## US 1.21 - Refer Other Users
+## US 1.20 - Refer Other Users
 > **As a User** <br></br>
 > **I want** to be able to refer another user<br></br>
 > **So that** my rewards scale based on the amount of usage my refers use the app.
@@ -248,7 +236,7 @@
 
 ***
 
-## US 1.22 - Daily Login Bonus
+## US 1.21 - Daily Login Bonus
 > **As a User** <br></br>
 > **I want** to be able to receive a daily login bonus<br></br>
 > **So that** logging in daily gives benefits.
@@ -259,7 +247,7 @@
 
 ***
 
-## US 1.23 - Complete Challenges
+## US 1.22 - Complete Challenges
 > **As a User** <br></br>
 > **I want** to be able to complete challenges<br></br>
 > **So that** I can get rewards and experience.
@@ -270,7 +258,7 @@
 
 ***
 
-## US 1.24 - Leaderboards
+## US 1.23 - Leaderboards
 > **As a User** <br></br>
 > **I want** to be able to show up on the leaderboards<br></br>
 > **So that** I can see my rank among other users.
@@ -280,7 +268,7 @@
 
 ***
 
-## US 1.25 - View Challenges
+## US 1.24 - View Challenges
 > **As a User** <br></br>
 > **I want** to be able to view completed and in-progress challenges<br></br>
 > **So that** I can see what challenges I'm working towards and finished.
@@ -290,7 +278,7 @@
 
 ***
 
-## US 1.26 - View Items in Redeemable
+## US 1.25 - View Items in Redeemable
 > **As a User** <br></br>
 > **I want** to be able to view items in my Redeemable <br></br>
 > **So that** I can see what I have bought that I haven't redeemed.
@@ -301,7 +289,7 @@
 
 ***
 
-## US 1.27 - View Transaction Log
+## US 1.26 - View Transaction Log
 > **As a User** <br></br>
 > **I want** to be able to view my transaction log<br></br>
 > **So that** I can see if my points match up with the amount I earned and spent
@@ -312,7 +300,7 @@
 
 ***
 
-## US 1.28 - Referral Rewards
+## US 1.27 - Referral Rewards
 > **As a User** <br></br>
 > **I want** to be able to receive referral rewards based on my reefer's engagement<br></br>
 > **So that** I will encourage more new users to use the application.
@@ -322,7 +310,7 @@
 
 ***
 
-## US 1.29 - View Redeemable Item Coupon
+## US 1.28 - View Redeemable Item Coupon
 > **As a User** <br></br>
 > **I want** to be able to view my items coupons inside my Redeemable<br></br>
 > **So that** I can show the vendor to receive my prize.
@@ -333,7 +321,7 @@
 
 ***
 
-## US 1.30 - Referral
+## US 1.29 - Referral
 > **As a User** <br></br>
 > **I want** to be able to see people I referred<br></br>
 > **So that** I can track how many their are for my challenges.
