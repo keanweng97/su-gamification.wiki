@@ -198,7 +198,10 @@ Clicking the drop-down menu at the top right of the application will bring up a 
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminSearchUser2.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminSearchUser.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminEditUserPoints.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminUserTransactionLog.png" width=150></img>
+
 <br />
 - Clicking on the search user tab on the drop-down menu will bring the admin to a page where the user can search for users. <br></br>
-- The admin can then add or remove points from users.
+- The admin can click on the pencil icon to add or remove points from users. <br></br>
+- The admin can click on the folder icon to view a transaction log of that user.
 <br />
