@@ -346,7 +346,7 @@
 
 ***
 
-## Use Case 1.13. View Help  ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 1.13. View Help  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.14
 
