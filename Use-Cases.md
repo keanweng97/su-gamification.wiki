@@ -1280,3 +1280,31 @@
 6.1 Displays empty screen and remains on page
 
 ***
+
+## Use Case 2.22. Delete/End Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+
+`Related to user story :` 
+
+`Actors:` Admin
+
+`Description:` Let the admin delete/end existing challenges.
+
+`Trigger:` Close button was clicked
+
+`Precondition:` Admin is on challenges page
+
+`Postcondition:` Challenge closed and removed from challenge page.
+
+`Basic flow:`
+1. Admin clicks close button
+2. System displays message asking for confirmation
+3. Admin clicks confirm button
+4. System removes challenge from challenges page
+5. System remains on challenges page
+
+`Exceptions:`
+
+5. Admin clicks cancel button or back on mobile <br></br>
+5.1 System directs admin back to challenges page
+
+***
