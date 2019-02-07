@@ -26,7 +26,7 @@
 > **So that** I can see my level, points, my history of attending events, surveys and quizzes.
 
 > **Acceptance Tests**
-> 1. Need to ensure the button in the dropdown menu will open. 
+> 1. Need to ensure the button in the drop-down menu will open. 
 > 2. When the profile button is clicked, it will take me to my profile. 
 > 3. User input is their specific user data.
 
@@ -155,9 +155,9 @@
 > **So that** I can find my way to the event.
 
 > **Acceptance Tests**
-> 1. when the user clicks on the google maps button, it redicects it to the google maps app.
-> 2. If not possbile in ios, it then takes them to the even in apple maps
-> 3. The event location is correctly shows the location in google maps/apple maps
+> 1. when the user clicks on the google maps button, it redirects it to the google maps app.
+> 2. If not possible in ios, it then takes them to the even in apple maps
+> 3. The event location is correctly shows the location in google maps
 
 ***
 
@@ -244,7 +244,7 @@
 > **So that** my rewards scale based on the amount of usage my refers use the app.
 
 > **Acceptance Tests**
-> 1. When a new user enters a referral code, the refer and referral is recorded on the backend. 
+> 1. When a new user enters a referral code, the refer and referral is recorded on the back-end. 
 
 ***
 
@@ -254,6 +254,8 @@
 > **So that** logging in daily gives benefits.
 
 > **Acceptance Tests**
+> 1. If the user hasn't logged in on the current day, they will receive their daily login bonus. Verified through their user profile.
+> 2. If the user has logged in on the current day, they will not see the daily login screen.
 
 ***
 
@@ -263,6 +265,8 @@
 > **So that** I can get rewards and experience.
 
 > **Acceptance Tests**
+> 1. If a challenge is incomplete and the user completes it, they will receive the reward for the challenge, and when viewing challenges it will be marked as complete.
+> 2. If a challenge is in-progress then the challenge will remain incomplete on the profile screen.
 
 ***
 
@@ -272,6 +276,7 @@
 > **So that** I can see my rank among other users.
 
 > **Acceptance Tests**
+> 1. User is able to click on leaderboards and see the top 25 placements.
 
 ***
 
@@ -281,6 +286,7 @@
 > **So that** I can see what challenges I'm working towards and finished.
 
 > **Acceptance Tests**
+> 1. User is able to see in-progress challenges and completed challenges on their profile.
 
 ***
 
@@ -290,32 +296,40 @@
 > **So that** I can see what I have bought that I haven't redeemed.
 
 > **Acceptance Tests**
+> 1. If the user has no items, display blank page.
+> 2. If user has redeemables, display them. If user clicks on them, display pop-up.
 
 ***
 
-## US 1.26 - View Transaction Log
+## US 1.27 - View Transaction Log
 > **As a User** <br></br>
 > **I want** to be able to view my transaction log<br></br>
 > **So that** I can see if my points match up with the amount I earned and spent
 
 > **Acceptance Tests**
+> 1. If the user has no transactions, display blank page.
+> 2. If user has transactions, display them.
 
 ***
 
-## US 1.27 - Referral Rewards
+## US 1.28 - Referral Rewards
 > **As a User** <br></br>
 > **I want** to be able to receive referral rewards based on my reefer's engagement<br></br>
 > **So that** I will encourage more new users to use the application.
 
 > **Acceptance Tests**
+> 1. Referral rewards shows up on challenges in users profile.
 
 ***
-## US 1.28 - View Redeemable Item Coupon
+
+## US 1.29 - View Redeemable Item Coupon
 > **As a User** <br></br>
 > **I want** to be able to view my items coupons inside my Redeemable<br></br>
 > **So that** I can show the vendor to receive my prize.
 
 > **Acceptance Tests**
+> 1. If the user has no items, display blank page.
+> 2. If user has redeemables, display them. If user clicks on them, display pop-up.
 
 ***
 
@@ -351,7 +365,7 @@
 > **So that** I can add, delete or modify a quiz.
 
 > **Acceptance Tests**
-> 1. The drop down menu must have the button for the quizes option 
+> 1. The drop down menu must have the button for the quizzes option 
 
 ***
 
@@ -361,6 +375,7 @@
 > **So that** it can be distributed for users to complete.
 
 > **Acceptance Tests**
+> 1. Admin fills out quiz form, and it displays on view quizzes page.
 
 ***
 
@@ -383,7 +398,7 @@
 
 > **Acceptance Tests**
 > 1. The quiz is removed from the admin page
-> 2. the quiz is not viewable by users
+> 2. the quiz is not view-able by users
 
 ***
 
@@ -403,17 +418,17 @@
 > **So that** I can add an event users can attend.
 
 > **Acceptance Tests**
-> 1. The event in its entirety is viewable by admins, and users. Users can participate in events. Geolocation is activated for the event. 
+> 1. The event in its entirety is view-able by admins, and users. Users can participate in events. Geo-location is activated for the event. 
 
 ***
 
 ## US 2.09 - Modify Event
 > **As a Admin** <br></br>
 > **I want** to be able to modify an event<br></br>
-> **So that** an event can be modified in case the geolocation input or other information is incorrect.
+> **So that** an event can be modified in case the geo-location input or other information is incorrect.
 
 > **Acceptance Tests**
-> 1. The updated event is refreshed and viewable by both admins and users
+> 1. The updated event is refreshed and view-able by both admins and users
 
 ***
 
@@ -423,7 +438,7 @@
 > **So that** I can have the option to end it early.
 
 > **Acceptance Tests**
-> 1. The event is not viewable by users who have not completed the event. 
+> 1. The event is not view-able by users who have not completed the event. 
 > 2. The event is in the history of users who have completed the event. 
 
 ***
@@ -444,7 +459,7 @@
 > **So that** I can collect information on certain topics.
 
 > **Acceptance Tests**
-> 1. The survey is viewable by users. 
+> 1. The survey is view-able by users. 
 > 2. Completed surveys are complete
 
 ***
@@ -455,9 +470,9 @@
 > **So that** I can have the option to end it early.
 
 > **Acceptance Tests**
-> 1. The survey is not viewable by users who have not completed the survey. 
-> 2. The survey is viewable in the history of users that have completed the survey. 
-> 3. Data recieved from the surveys are retained and not deleted.
+> 1. The survey is not view-able by users who have not completed the survey. 
+> 2. The survey is view-able in the history of users that have completed the survey. 
+> 3. Data received from the surveys are retained and not deleted.
 
 ***
 
@@ -467,7 +482,7 @@
 > **So that** I can view information on the user such as their level, points, and event history.
 
 > **Acceptance Tests**
-> 1. The search function must be functioning (ie, not ommit users, not have users that are not relevant to the search key) 
+> 1. The search function must be functioning (ie, not omit users, not have users that are not relevant to the search key) 
 > 2. The user information shown is correct and links to a more detailed information page
 
 ***
@@ -498,7 +513,7 @@
 > **So that** I can see what users get incorrect.
 
 > **Acceptance Tests**
-> 1. There is a correct ammount of data in proportion to the number of users that completed the quiz. 
+> 1. There is a correct amount of data in proportion to the number of users that completed the quiz. 
 
 ***
 
@@ -542,6 +557,7 @@
 > **So that** users have more opportunities to get points and experience while keeping them engaged.
 
 > **Acceptance Tests**
+> 1. Admin fills out challenge form and it is displayed on view challenges page.
 
 ***
 
@@ -551,6 +567,7 @@
 > **So that** if the wording is misleading or spelled incorrectly, could be modified.
 
 > **Acceptance Tests**
+> 1. If challenge exists, displays a page with filled in information. When admin makes changes, displays updated content on challenges page.
 
 ***
 
@@ -560,6 +577,8 @@
 > **So that** I can see what challenges exist.
 
 > **Acceptance Tests**
+> 1. If challenges exist, display them.
+> 2. If challenges don't exist, display nothing.
 
 ***
 
@@ -578,14 +597,25 @@
 > **So that** I can keep help/contact page to be up to date.
 
 > **Acceptance Tests**
+> 1. Admin is able to go to help page, and change content, save changes and view updated page.
 
 ***
+
 ## US 2.26 - Modify Surveys
 > **As a Admin** <br></br>
 > **I want** to be able to modify a survey <br></br>
 > **So that** I can make typo corrections or modify rewards.
 
 > **Acceptance Tests**
-> 1. clicking on the survey opens up the correct page.
+> 1. Clicking on the survey opens up the correct page.
 > 2. The survey is modified on the admin side
 > 3. The survey is changed on the user side
+
+***
+## US 2.27 - View User Transaction Logs
+> **As a Admin** <br></br>
+> **I want** to be able to view user transaction logs <br></br>
+> **So that** I can check if the users points match the amount of events they have attended and spent.
+
+> **Acceptance Tests**
+> 1. Admin can search for a user and display their transaction log on screen, if empty display blank page.
