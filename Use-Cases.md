@@ -589,7 +589,7 @@
 
 ## Use Case 1.21. View Referrals ![#ff9400](https://placehold.it/15/ff9400/000000?text=+)
 
-`Related to user story :` US 1.27
+`Related to user story :` US 1.30
 
 `Actors:` User
 
