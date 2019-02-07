@@ -1,4 +1,6 @@
-<img src="" width=150></img>
+[Full Storyboard](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardV5.pdf)
+
+**Note:** Any panel that has a drop-down menu option can have the front portion before it substituted by any other panel that has the drop-down menu icon. We just showed the execution path from login to destination.
 
 # User 
 
