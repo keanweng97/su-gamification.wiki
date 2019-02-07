@@ -4,7 +4,8 @@ Welcome to the SU Gamification wiki!
 
 * Storyboard and UI
     * [Full Storyboard](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/Storyboard.pdf)
-    * [Individual panels](https://github.com/cmput401-winter2019/su-gamification/wiki/Storyboard-Panels)
+    * [Individual Panels](https://github.com/cmput401-winter2019/su-gamification/wiki/Storyboard-Panels)
+    * [Use Case Execution Paths](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Case-Execution-Path)
 * [User Stories](https://github.com/cmput401-winter2019/su-gamification/wiki/User-Stories)
 * [Use Cases](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Cases)
 * Requirements
