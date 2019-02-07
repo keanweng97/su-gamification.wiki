@@ -614,34 +614,7 @@
 
 ***
 
-## Use Case 1.22. Enter Referral email address ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
-
-`Related to user story :` US 1.21
-
-`Actors:` User
-
-`Description:` Allow a user enter email address of individual who referred them
-
-`Trigger:` 
-
-`Precondition:` User is not being referred
-
-`Postcondition:`  User is referred
-
-`Basic flow:`
-1. User logs in and is authenticated (Use Case 1)
-2. System pop-up asking for email of individual who referred them
-3. User enters email
-4. System stores use as a referee for the person who referred them
-
-`Exceptions:`
-
-2. User enters invalid email address <br></br>
-2.1 System displays message indicating invalid email address, stays on screen <br></br>
-
-***
-
-## Use Case 1.23. Receive Daily Login ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.22. Receive Daily Login ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 1.22
 
