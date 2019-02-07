@@ -302,7 +302,7 @@
 
 ## US 1.27 - Referral Rewards
 > **As a User** <br></br>
-> **I want** to be able to receive referral rewards based on my reefer's engagement<br></br>
+> **I want** to be able to receive referral rewards based on my referee's engagement<br></br>
 > **So that** I will encourage more new users to use the application.
 
 > **Acceptance Tests**
