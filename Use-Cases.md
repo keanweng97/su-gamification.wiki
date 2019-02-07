@@ -10,7 +10,7 @@
 ***
 
 
-## Use Case 1. User Authentication - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.01 User Authentication - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.01
 
@@ -43,7 +43,7 @@
 
 ***
 
-## Use Case 2 View Default Home Page ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.02 View Default Home Page ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.02
 
@@ -68,7 +68,7 @@
 
 ***
 
-## Use Case 3. View Profile ![#ff9400](https://placehold.it/15/ff9400/000000?text=+)
+## Use Case 1.03. View Profile ![#ff9400](https://placehold.it/15/ff9400/000000?text=+)
 
 `Related to user story :` 1.03
 
@@ -93,7 +93,7 @@
 
 ***
 
-## Use Case 4. Complete a Survey ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.04. Complete a Survey ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.04  & 1.06
 
@@ -126,7 +126,7 @@
 
 ***
 
-## Use case 5. Complete a Quiz ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use case 1.05. Complete a Quiz ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.04 & 1.07
 
@@ -159,7 +159,7 @@
 
 ***
 
-## Use Case 6. Attend an Event ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.06. Attend an Event ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.05
 
@@ -186,7 +186,7 @@
 3.2 System remains on event info page 
 
 ***
-## Use case 7. Buy items from the Shop ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use case 1.07. Buy items from the Shop ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.08
 
@@ -226,7 +226,7 @@
 
 ***
 
-## Use Case 8. View Event ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.08. View Event ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.09
 
@@ -252,7 +252,7 @@
 1.2 System remains on homepage
 
 ***
-## Use Case 9. Exit a Survey ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.09. Exit a Survey ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.10
 
@@ -274,7 +274,7 @@
 
 ***
 
-## Use Case 10. Exit a Quiz ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.10. Exit a Quiz ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.11
 
@@ -296,7 +296,7 @@
 
 ***
 
-## Use Case 11. View Shop ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.11. View Shop ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.12
 
@@ -320,7 +320,7 @@
 `Exceptions:`
 
 ***
-## Use Case 12. View event location on google maps ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 1.12. View event location on google maps ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
 `Related to user story :` 1.13
 
@@ -346,7 +346,7 @@
 
 ***
 
-## Use Case 13. View Help  ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 1.13. View Help  ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
 `Related to user story :` 1.14
 
@@ -365,7 +365,7 @@
 2. System redirects them to help page and displays information for help/contact
 ***
 
-## Use Case 14. View Redeemables ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
+## Use Case 1.14. View Redeemables ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
 
 `Related to user story :` 1.18
 
@@ -393,7 +393,7 @@
 3.2.1 System remains on Redeemable page
 
 ***
-## Use Case 15. View coupon ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
+## Use Case 1.15. View coupon ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
 
 `Related to user story :` 1.20
 
@@ -420,7 +420,7 @@
 
 ***
 
-## Use Case 16. Complete Challenges ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
+## Use Case 1.16. Complete Challenges ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
 
 `Related to user story :` 1.23
 
@@ -456,7 +456,7 @@
 3.2.1 System remains on profile page
 
 ***
-## Use Case 17. View Leaderboard ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
+## Use Case 1.17. View Leaderboard ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
 
 `Related to user story :` 1.24
 
@@ -483,7 +483,7 @@
 
 ***
 
-## Use Case 18. View Challenges ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
+## Use Case 1.18. View Challenges ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
 
 `Related to user story :` 1.25
 
@@ -514,7 +514,7 @@
 
 ***
 
-## Use Case 19. View Transaction Logs ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 1.19. View Transaction Logs ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
 `Related to user story :` 1.29
 
@@ -543,7 +543,7 @@
 
 ***
 
-## Use Case 20. User Referral ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
+## Use Case 1.20. User Referral ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
 
 `Related to user story :` 1.19 and 1.27
 
@@ -587,7 +587,7 @@
 
 ***
 
-## Use Case 21. View Referrals ![#ff9400](https://placehold.it/15/ff9400/000000?text=+)
+## Use Case 1.21. View Referrals ![#ff9400](https://placehold.it/15/ff9400/000000?text=+)
 
 `Related to user story :` US 1.27
 
@@ -614,7 +614,7 @@
 
 ***
 
-## Use Case 22. Enter Referral email address ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
+## Use Case 1.22. Enter Referral email address ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
 
 `Related to user story :` US 1.21
 
@@ -641,7 +641,7 @@
 
 ***
 
-## Use Case 23. Receieve Daily Login ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.23. Receieve Daily Login ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 1.22
 
@@ -666,7 +666,7 @@
 
 ***
 
-## 1. Authentication ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.01. Authentication ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.01
 
@@ -698,7 +698,7 @@
 
 ***
 
-## 2. View Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.02 View Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.07
 
@@ -727,7 +727,7 @@
 
 ***
 
-## 3. View Quizzes ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.03 View Quizzes ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.03
 
@@ -756,7 +756,7 @@
 
 ***
 
-## 4. View Surveys ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.04. View Surveys ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.11
 
@@ -785,7 +785,7 @@
 
 ***
 
-## 5. Add Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.05. Add Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.08
 
@@ -814,7 +814,7 @@
 
 ***
 
-## 6. Add Quizzes ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.06. Add Quizzes ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.04
 
@@ -843,7 +843,7 @@
 
 ***
 
-## 7. Add Surveys ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.07. Add Surveys ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.12
 
@@ -872,7 +872,7 @@
 
 ***
 
-## 8. Edit Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.08. Edit Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.09
 
@@ -902,7 +902,7 @@
 
 ***
 
-## 9. Edit Quizzes ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.09. Edit Quizzes ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.05
 
@@ -932,7 +932,7 @@
 
 ***
 
-## 10. Edit Surveys ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.10. Edit Surveys ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.26
 
@@ -962,7 +962,7 @@
 
 ***
 
-## 11. Delete/End Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.11. Delete/End Events ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.10
 
@@ -990,7 +990,7 @@
 
 ***
 
-## 12. Delete/End Quiz ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.12. Delete/End Quiz ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.06
 
@@ -1018,7 +1018,7 @@
 
 ***
 
-## 13. Delete/End Survey ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.13. Delete/End Survey ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.13
 
@@ -1046,7 +1046,7 @@
 
 ***
 
-## 14. View Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 2.14. View Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
 `Related to user story :` US 2.23
 
@@ -1075,7 +1075,7 @@
 
 ***
 
-## 15. Add Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 2.15. Add Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
 `Related to user story :` US 2.21
 
@@ -1104,7 +1104,7 @@
 
 ***
 
-## 16. Edit Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 2.16. Edit Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
 `Related to user story :` US 2.22
 
@@ -1134,7 +1134,7 @@
 
 ***
 
-## 17. View Transaction Logs ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.17. View Transaction Logs ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.02
 
@@ -1159,7 +1159,7 @@
 
 ***
 
-## 18. View Statistics Page ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.18. View Statistics Page ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.17
 
@@ -1188,7 +1188,7 @@
 
 ***
 
-## 19. Search for User ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.19. Search for User ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.14
 
@@ -1215,7 +1215,7 @@
 
 ***
 
-## 20. Admins remove or add points to User ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.20. Admins remove or add points to User ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.15  & 2.16
 
@@ -1249,7 +1249,7 @@
 
 ***
 
-## 21. Admins views user transaction log ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.21. Admins views user transaction log ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.27
 
