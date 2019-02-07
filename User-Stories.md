@@ -333,6 +333,17 @@
 
 ***
 
+## US 1.30 - Referral
+> **As a User** <br></br>
+> **I want** to be able to see people I referred<br></br>
+> **So that** I can track how many their are for my challenges.
+
+> **Acceptance Tests**
+> 1. User is able to click on referral and see those he referred.
+> 2. User sees blank page if he has referred nobody
+
+***
+
 # Admin
 
 ***
