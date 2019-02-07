@@ -1134,28 +1134,35 @@
 
 ***
 
-## Use Case 2.17. View Transaction Logs ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.17. User Transaction Log ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
-`Related to user story :` US 2.02
+`Related to user story :` US 2.27
 
 `Actors:` Admin
 
-`Description:` Let the admin view where the points are being spent
+`Description:` Let admin views a user's transaction log
 
-`Trigger:` N/A
+`Trigger:` Admin clicks view transaction log button
 
-`Precondition:` Admin is on transaction page
+`Precondition:` Admin is on search user page
 
-`Postcondition:` N/A
+`Postcondition:` Desired user information is displayed on transaction
 
 `Basic flow:`
-1. Admin clicks transaction page from dropdown
-2. System retrieves all transaction made and displays on transaction page
+1. Admin clicks on search user from dropdown
+2. System retrieves the list of all the users as well as a search bar   
+3. Admin enters the user's name or email address
+4. System retrieves results and displays on screen
+5. Admin selects transaction option 
+6. System displays information with display the users transaction log on screen
 
 `Exceptions:`
 
-2. No transaction has been made <br></br>
-2.1 Displays empty page
+4. No email within system database <br></br>
+4.1 Displays empty list and stays on search user page
+
+6. User has no transaction <br></br>
+6.1 Displays empty screen and remains on page
 
 ***
 
@@ -1249,39 +1256,7 @@
 
 ***
 
-## Use Case 2.21. Admins views user transaction log ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
-
-`Related to user story :` US 2.27
-
-`Actors:` Admin
-
-`Description:` Let admin views a user's transaction log
-
-`Trigger:` Admin clicks view transaction log button
-
-`Precondition:` Admin is on search user page
-
-`Postcondition:` Desired user information is displayed on transaction
-
-`Basic flow:`
-1. Admin clicks on search user from dropdown
-2. System retrieves the list of all the users as well as a search bar   
-3. Admin enters the user's name or email address
-4. System retrieves results and displays on screen
-5. Admin selects transaction option 
-6. System displays information with display the users transaction log on screen
-
-`Exceptions:`
-
-4. No email within system database <br></br>
-4.1 Displays empty list and stays on search user page
-
-6. User has no transaction <br></br>
-6.1 Displays empty screen and remains on page
-
-***
-
-## Use Case 2.22. Delete/End Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
+## Use Case 2.21. Delete/End Challenges ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
 `Related to user story :` 
 
