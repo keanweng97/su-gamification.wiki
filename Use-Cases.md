@@ -395,7 +395,7 @@
 ***
 ## Use Case 1.15. View coupon ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
 
-`Related to user story :` 1.20
+`Related to user story :` 1.28
 
 `Actors:` User
 
@@ -422,7 +422,7 @@
 
 ## Use Case 1.16. Complete Challenges ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
 
-`Related to user story :` 1.23
+`Related to user story :` 1.22
 
 `Actors:` User
 
@@ -458,7 +458,7 @@
 ***
 ## Use Case 1.17. View Leaderboard ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
 
-`Related to user story :` 1.24
+`Related to user story :` 1.23
 
 `Actors:` User
 
@@ -485,7 +485,7 @@
 
 ## Use Case 1.18. View Challenges ![#ff9400](https://placehold.it/15/ff9400/000000?text=+) 
 
-`Related to user story :` 1.25
+`Related to user story :` 1.24
 
 `Actors:` User
 
@@ -516,7 +516,7 @@
 
 ## Use Case 1.19. View Transaction Logs ![#1589F0](https://placehold.it/15/1589F0/000000?text=+)
 
-`Related to user story :` 1.29
+`Related to user story :` 1.26
 
 `Actors:` User
 
@@ -545,7 +545,7 @@
 
 ## Use Case 1.20. User Referral ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
 
-`Related to user story :` 1.19 and 1.27
+`Related to user story :` 1.29 and 1.27
 
 `Actors:` User
 
@@ -589,7 +589,7 @@
 
 ## Use Case 1.21. View Referrals ![#ff9400](https://placehold.it/15/ff9400/000000?text=+)
 
-`Related to user story :` US 1.30
+`Related to user story :` US 1.29
 
 `Actors:` User
 
@@ -616,7 +616,7 @@
 
 ## Use Case 1.22. Receive Daily Login ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
-`Related to user story :` US 1.22
+`Related to user story :` US 1.21
 
 `Actors:` User
 
