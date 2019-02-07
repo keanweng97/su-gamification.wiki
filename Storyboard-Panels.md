@@ -86,6 +86,7 @@
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Shop.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/ShopConfirm.png" width=150></img>
+<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/ShopConfirm2.png" width=150></img>
 <br />
 - Clicking the shop tab on the drop-down menu will bring the user to a page containing items purchasable with points earned in the application. <br></br>
 - Clicking on an item will display a message asking the user if they would like to purchase the item.
