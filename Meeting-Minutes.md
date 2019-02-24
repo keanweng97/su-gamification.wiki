@@ -36,3 +36,26 @@ In the following document contains all of the meeting minutes for each meet up t
 * What: Met up with the TA to discuss progress on sprint 1, and asked questions to clarify pressing issues.
 * How Long: 30 Minutes
 
+### February 11th, 2019.
+
+* Who: Everyone attended + Client + TA + Tec Team
+* What: Met up with client and discussed work done in sprint 1.
+* How Long: 1 Hour
+
+### February 15th, 2019.
+
+* Who: Everyone attended + TA
+* What: Met up with the TA to discuss results from sprint 1.
+* How Long: 30 Minutes
+
+### February 18th, 2019.
+
+* Who: Chase Buhler, Kean Weng Yap, Ivan Tse, Andy Li
+* What: Started project (Went over sprint 2 requirements and started working on base tasks)
+* How Long: 7 Hours
+
+### February 20th, 2019.
+
+* Who: Chase Buhler, Kean Weng Yap, Ivan Tse, Andy Li
+* What: Continued working on project (Finished prototypes of models and basic admin and user interfaces. Basic working user authentication.
+* How Long: 10 Hours
