@@ -13,7 +13,7 @@ Welcome to the SU Gamification wiki!
 * [Use Cases](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Cases)
 * Requirements
 * Project Overview
-    * [Full Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Project-Description)
+    * [Full Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Full-Project-Description)
     * [Summarized Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Summarized-Project-Description)
     * [Glossary](https://github.com/cmput401-winter2019/su-gamification/wiki/Glossary)
     * [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
