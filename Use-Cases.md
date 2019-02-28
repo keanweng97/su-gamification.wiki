@@ -25,9 +25,9 @@
 `Postcondition:`
 
 `Basic flow:`
-1. User enters email on login page and clicks login
-2. System redirects user to university login site
-3. User enters email and password and clicks login
+1. User presses login page
+2. System redirects user to google authentication
+3. User enters valid email associated with ualberta and password 
 4. System verifies login info
 5. System directs user to homepage
 
@@ -113,7 +113,7 @@
 3. System directs user to new page with survey details
 4. User fills out survey and clicks complete
 5. System pops up message rewarding user with points and experience
-6. System directs user back to homepage
+6. System directs user back to event list
 
 `Exceptions:`
 
@@ -122,7 +122,7 @@
 1.2 System remains on homepage
 
 4. User clicks cancel button or back on mobile <br></br>
-4.1 System returns user to homepage 
+4.1 System returns user to event list
 
 ***
 
@@ -136,7 +136,7 @@
 
 `Trigger:` Quiz was clicked
 
-`Precondition:` User is on homepage, quizzes exists
+`Precondition:` User is on homepage or event list, quizzes exists
 
 `Postcondition:`
 
@@ -146,7 +146,7 @@
 3. System directs user to new page with quiz details
 4. User fills out quiz and clicks complete
 5. System pops up message showing final score on quiz and rewards and experience earned
-6. System directs user back to homepage
+6. System directs user back to quiz list
 
 `Exceptions:`
 
