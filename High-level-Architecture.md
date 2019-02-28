@@ -1,0 +1,1 @@
+![High Level Architecture](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/High%20level%20Architecture.png)
