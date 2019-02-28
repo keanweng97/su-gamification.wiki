@@ -38,7 +38,7 @@ In the following document contains all of the meeting minutes for each meet up t
 
 ### February 11th, 2019.
 
-* Who: Everyone attended + Client + TA + Tec Team
+* Who: Everyone attended + Client + TA + Tec Team + Ashley Herman
 * What: Met up with client and discussed work done in sprint 1.
 * How Long: 1 Hour
 
@@ -57,5 +57,23 @@ In the following document contains all of the meeting minutes for each meet up t
 ### February 20th, 2019.
 
 * Who: Chase Buhler, Kean Weng Yap, Ivan Tse, Andy Li
-* What: Continued working on project (Finished prototypes of models and basic admin and user interfaces. Basic working user authentication.
+* What: Continued working on project (Finished prototypes of models and basic admin and user interfaces. Basic working user authentication.)
 * How Long: 10 Hours
+
+### February 25th, 2019.
+
+* Who: Chase Buhler, Ivan Tse, Andy Li, Marissa Snihur, James Jewitt
+* What: Continued working on project (Finished editing, adding, and deleting/ending of surveys and quizzes. User authentication working. Base template, event page template, and quiz page template completed. Started transaction logging.)
+* How Long: 8 Hours
+
+### February 27th, 2019.
+
+* Who: Everyone attended
+* What: Continued working on project (Finished transaction logging and creation. Added transaction to events, surveys and quizzes. Completed shop page and template. Home templated completed. Adding, deleting/ending and editing events mainly work.)
+* How Long: 5 Hours
+
+### February 27th, 2019.
+
+* Who: Everyone attended + Ashley Herman + Anna Chakravorty
+* What: Met up with Ashley and Anna to discuss what we needed to provide to the them and what they needed to provide to us. We also showed them the current working prototype and received feedback on it.
+* How Long: 1 Hour
