@@ -48,6 +48,12 @@ In the following document contains all of the meeting minutes for each meet up t
 * What: Met up with the TA to discuss results from sprint 1.
 * How Long: 30 Minutes
 
+### February 15th, 2019.
+
+* Who: Everyone attended + TA + Eleni
+* What: Met up with the TA and Eleni to discuss what our project would look like moving forward, cleared up who was doing what (in regards to Profile, and who was doing UI/backend). Also discussed using a designer to design the entire application for the front end.
+* How Long: 30 Minutes
+
 ### February 18th, 2019.
 
 * Who: Chase Buhler, Kean Weng Yap, Ivan Tse, Andy Li
