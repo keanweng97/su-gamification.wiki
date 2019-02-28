@@ -57,7 +57,7 @@ In the following document contains all of the meeting minutes for each meet up t
 ### February 18th, 2019.
 
 * Who: Chase Buhler, Kean Weng Yap, Ivan Tse, Andy Li
-* What: Started project (Went over sprint 2 requirements and started working on base tasks)
+* What: Started project (Went over sprint 2 requirements and started working on base tasks such as learning how to make Django models and how to implement things in Django.)
 * How Long: 7 Hours
 
 ### February 20th, 2019.
