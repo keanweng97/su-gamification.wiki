@@ -764,7 +764,7 @@
 
 `Actors:` Admin
 
-`Description:` Let the admin add new events.
+`Description:` Let the admin add new events, where they can specify the description of the event, images of the event, points and experience awarded from the event, location of the event, and the start date and end date of the event.
 
 `Trigger:` Add button was clicked on
 
@@ -851,7 +851,7 @@
 
 `Actors:` Admin
 
-`Description:` Let the admin edit existing events.
+`Description:` Let the admin edit the description, images, location, start date, end date, points, and experience associated with the existing event.
 
 `Trigger:` Edit button was clicked on
 
