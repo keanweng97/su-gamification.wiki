@@ -1,0 +1,1 @@
+![UML](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/SU%20Gamification%20UML.png)
