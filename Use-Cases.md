@@ -637,7 +637,7 @@
 
 ## Use Case 1.23. Level Up ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
-`Related to user story :` US 1.21
+`Related to user story :` US 1.04
 
 `Actors:` User
 
