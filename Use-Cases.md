@@ -633,6 +633,30 @@
 2. System pop-up message displaying daily login reward received 
 3. User goes to profile and verifies daily login reward has been received (gain more exp)
 
+## Use Case 1.23. Attend Event Geolocation ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+
+`Related to user story :` US 1.21
+
+`Actors:` User
+
+`Description:` Allow a user to get points and experience for attending event
+
+`Trigger:` User is on event detail page and is in correct geolocation when the event is active
+
+`Precondition:` User has not received points and experience but is in correct geolocation
+
+`Postcondition:`  User is receives points and experience
+
+`Basic flow:`
+1. User is on event detail page and clicks attend event
+2. System will verify if the user is currently at the correct geolocation and redirects user back to event list
+3. User is in event list
+
+`Exceptions:`
+2. User is not in correct geolocation <br></br>
+2.1 System displays error message poppup and they have not received points <br></br>
+2.2 System remains on event detail page
+
 ***
 
 # Admin
