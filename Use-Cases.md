@@ -635,6 +635,30 @@
 
 ***
 
+## Use Case 1.23. Level Up ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+
+`Related to user story :` US 1.21
+
+`Actors:` User
+
+`Description:` Allow a user to level up by getting experiences from completing tasks
+
+`Trigger:` User gains enough experience to level up
+
+`Precondition:` User has experience
+
+`Postcondition:`  User levels up, and if there's excess experience, transfer to next level
+
+`Basic flow:`
+1. User completes a task
+2. System retrieves experience details for task from database
+3. System rewards user with experience
+4. System calculates experience threshold at current level, and checks if user levels up
+5. System announces level up to user
+6. System deducts experience from user
+
+***
+
 # Admin
 
 ***
