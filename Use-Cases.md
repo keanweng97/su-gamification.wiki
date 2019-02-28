@@ -49,7 +49,7 @@
 
 `Actors:` User
 
-`Description:` Let the user see all the events that are going on
+`Description:` Let the user see all ongoing events, surveys, and quizzes.
 
 `Trigger:` N/A
 
@@ -59,12 +59,12 @@
 
 `Basic flow:`
 1. User scrolls up and down on the main page 
-2. System shows a list of ongoing events
+2. System shows a list of ongoing events, quizzes and surveys
 
 `Exceptions:`
 
-2. No events exist <br></br>
-2.1 System displays a message saying no events currently available
+2. No events, quizzes or surveys exist <br></br>
+2.1 System displays a message saying no tasks currently available
 
 ***
 
@@ -99,7 +99,7 @@
 
 `Actors:` User
 
-`Description:` Let the user select a survey and answer it. 
+`Description:` Let the user select a survey and complete it, rewarding them with points and experience.
 
 `Trigger:` Survey was clicked
 
@@ -132,7 +132,7 @@
 
 `Actors:` User
 
-`Description:` Let a user select a quiz and answer it.
+`Description:` Let a user select a quiz and complete it, awarding them with experience and points if they answered all questions correctly.
 
 `Trigger:` Quiz was clicked
 
@@ -159,40 +159,40 @@
 
 ***
 
-## Use Case 1.06. Attend an Event ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 1.06. Attend Event Geolocation ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
-`Related to user story :` 1.05
+`Related to user story :` US 1.21
 
 `Actors:` User
 
-`Description:` Let a user prove they were at the event.
+`Description:` Allow a user to get points and experience for attending event
 
-`Trigger:` Attend event button was pressed.
+`Trigger:` User is on event detail page and is in correct geolocation when the event is active
 
-`Precondition:` User is on event info page
+`Precondition:` User has not received points and experience but is in correct geolocation
 
-`Postcondition:`
+`Postcondition:`  User is receives points and experience
 
 `Basic flow:`
-1. User arrives at event location.
-2. User clicks attend event button.
-3. System determines if user is at event via geolocation.
-4. System greys out button.
+1. User is on event detail page and clicks attend event
+2. System will verify if the user is currently at the correct geolocation and redirects user back to event list
+3. User is in event list
 
 `Exceptions:`
 
-3. User not at event location <br></br>
-3.1 System displays message saying user not inbound of event <br></br>
-3.2 System remains on event info page 
+2. User is not in correct geolocation <br></br>
+2.1 System displays error message popup and they have not received points <br></br>
+2.2 System remains on event detail page
 
 ***
+
 ## Use case 1.07. Buy items from the Shop ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` 1.08
 
 `Actors:` User
 
-`Description:` Let a user purchase items from the shop.
+`Description:` Let a user purchase items from the shop, using points earned from tasks.
 
 `Trigger:` Item was clicked in the shop page.
 
@@ -232,7 +232,7 @@
 
 `Actors:` User
 
-`Description:` Let a see more information about an event.
+`Description:` Let a user see more information about an event, including the description, images, location, start date, end date, points and experience.
 
 `Trigger:` Event was clicked
 
@@ -352,7 +352,7 @@
 
 `Actors:` User
 
-`Description:` Allow a user to get  help or contact someone
+`Description:` Allow a user to get help or contact someone
 
 `Trigger:` Help/Contact was clicked on dropdown  menu
 
@@ -426,7 +426,7 @@
 
 `Actors:` User
 
-`Description:`  Allows user to complete challenge
+`Description:`  Allows user to complete challenges, earning them points and experience.
 
 `Trigger:` N/A
 
@@ -462,7 +462,7 @@
 
 `Actors:` User
 
-`Description:` Allow a user to see leaderboard
+`Description:` Allow a user to see a leaderboard, displaying the top groups/individuals with the highest level/attendance.
 
 `Trigger:` 
 
@@ -620,7 +620,7 @@
 
 `Actors:` User
 
-`Description:` Allow a user to get daily login reward
+`Description:` Allow a user to get daily login reward, where the majority of the time it is experience and at certain milestones, points.
 
 `Trigger:` User Logs in
 
@@ -632,30 +632,6 @@
 1. User logs in and is authenticated (Use Case 1)
 2. System pop-up message displaying daily login reward received 
 3. User goes to profile and verifies daily login reward has been received (gain more exp)
-
-## Use Case 1.23. Attend Event Geolocation ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
-
-`Related to user story :` US 1.21
-
-`Actors:` User
-
-`Description:` Allow a user to get points and experience for attending event
-
-`Trigger:` User is on event detail page and is in correct geolocation when the event is active
-
-`Precondition:` User has not received points and experience but is in correct geolocation
-
-`Postcondition:`  User is receives points and experience
-
-`Basic flow:`
-1. User is on event detail page and clicks attend event
-2. System will verify if the user is currently at the correct geolocation and redirects user back to event list
-3. User is in event list
-
-`Exceptions:`
-2. User is not in correct geolocation <br></br>
-2.1 System displays error message poppup and they have not received points <br></br>
-2.2 System remains on event detail page
 
 ***
 
@@ -669,29 +645,27 @@
 
 `Actors:` Admin
 
-`Description:` Let the admin log in through their ualberta account.
+`Description:` Let the admin login through their super user account
 
-`Trigger:` Admin presses Admin Account
+`Trigger:` N/A
 
 `Precondition:` Account is an admin account
 
-`Postcondition:` Administrator will be able to view admin Home page
+`Postcondition:` Administrator will be able to view Django admin page.
 
 `Basic flow:`
-1. Admin presses enters email and presses Admin Account
-2. System redirects them to university of alberta authentication page
-3. Admin enters their email and password 
-4. System verifies login information
-5. System redirects admin to Administrator Homepage
+1. Admin fills in account info and presses login
+2. System redirects admin to Django admin page
+3. System retrieves objects from database and displays tags on admin page
 
 `Exceptions:`
 1. If email is does not have administrator privileges <br></br>
 1.1 System displays error <br></br>
 1.2 System remains on login page 
 
-3. There is no account with the provided login info <br></br>
-3.1 System displays error <br></br>
-3.2 System remains on authentication page
+1. There is no account with the provided login info <br></br>
+1.1 System displays error <br></br>
+1.2 System remains on login page
 
 ***
 
@@ -701,26 +675,24 @@
 
 `Actors:` Admin
 
-`Description:` Let the admin see a list of ongoing events.
+`Description:` Let the admin see a list of events.
 
-`Trigger:` Event tab was clicked on the drop-down menu.
+`Trigger:` Event tab was clicked on the Django admin page
 
 `Precondition:` Account is an admin account, Admin logged in
 
-`Postcondition:` Administrator will be able to view events page
+`Postcondition:` Administrator will be able to view events.
 
 `Basic flow:`
-1. Admin clicks drop-down menu
-2. System displays drop-down menu options
-3. Admin clicks on events tab 
-4. System retrieves list of event details from database
-5. System directs admin to a new page with event details
+1. Admin clicks on event tab
+2. System retrieves list of event details from database
+3. System directs admin to a event page displaying list of events
 
 `Exceptions:`
 
-5. There is no events ongoing <br></br>
-5.1 System displays message saying no events ongoing <br></br>
-5.2 System remains on events page
+3. There is no events ongoing <br></br>
+3.1 System displays message saying no events ongoing <br></br>
+3.2 System remains on events page
 
 ***
 
@@ -732,24 +704,22 @@
 
 `Description:` Let the admin see a list of ongoing quizzes.
 
-`Trigger:` Quiz tab was clicked on the drop-down menu.
+`Trigger:` Quiz tab was clicked on the Django admin page
 
 `Precondition:` Account is an admin account, Admin logged in
 
 `Postcondition:` Administrator will be able to view quizzes page
 
 `Basic flow:`
-1. Admin clicks drop-down menu
-2. System displays drop-down menu options
-3. Admin clicks on quiz tab 
-4. System retrieves list of quiz details from database
-5. System directs admin to a new page with quiz details
+1. Admin clicks on quiz tab 
+2. System retrieves list of quiz details from database
+3. System directs admin to a quiz page displaying a list of quizzes
 
 `Exceptions:`
 
-5. There is no quizzes ongoing <br></br>
-5.1 System displays message saying no quizzes ongoing <br></br>
-5.2 System remains on quizzes page
+3. There is no quizzes ongoing <br></br>
+3.1 System displays message saying no quizzes ongoing <br></br>
+3.2 System remains on quizzes page
 
 ***
 
@@ -761,24 +731,22 @@
 
 `Description:` Let the admin see a list of ongoing surveys.
 
-`Trigger:` Survey tab was clicked on the drop-down menu.
+`Trigger:` Survey tab was clicked on the Django admin page.
 
 `Precondition:` Account is an admin account, Admin logged in
 
 `Postcondition:` Administrator will be able to view Surveys page
 
 `Basic flow:`
-1. Admin clicks drop-down menu
-2. System displays drop-down menu options
-3. Admin clicks on surveys tab 
-4. System retrieves list of survey details from database
-5. System directs admin to a new page with survey details
+1. Admin clicks on surveys tab 
+2. System retrieves list of survey details from database
+3. System directs admin to a survey page displaying a list of surveys
 
 `Exceptions:`
 
-5. There is no surveys ongoing <br></br>
-5.1 System displays message saying no surveys ongoing <br></br>
-5.2 System remains on surveys page
+3. There is no surveys ongoing <br></br>
+3.1 System displays message saying no surveys ongoing <br></br>
+3.2 System remains on surveys page
 
 ***
 
@@ -790,7 +758,7 @@
 
 `Description:` Let the admin add new events, where they can specify the description of the event, images of the event, points and experience awarded from the event, location of the event, and the start date and end date of the event.
 
-`Trigger:` Add button was clicked on
+`Trigger:` Add button was clicked
 
 `Precondition:` Admin is on events page
 
@@ -805,6 +773,10 @@
 6. System directs admin back to events page
 
 `Exceptions:`
+
+3. Admin enters invalid info
+3.1 System displays error corresponding to invalid field
+3.2 System remains  
 
 4. Admin clicks cancel button or back on mobile <br></br>
 4.1 System directs admin back to events page
@@ -971,13 +943,13 @@
 
 `Precondition:` Admin is on events page
 
-`Postcondition:` Event closed and removed from events page
+`Postcondition:` Event status is changed to closed
 
 `Basic flow:`
 1. Admin clicks close button
 2. System displays message asking for confirmation
 3. Admin clicks confirm button
-4. System removes event from event page
+4. System changes event status to closed
 5. System remains on events page
 
 `Exceptions:`
@@ -999,13 +971,13 @@
 
 `Precondition:` Admin is on quizzes page
 
-`Postcondition:` Quiz closed and removed from quizzes page
+`Postcondition:` Quiz status changed to closed
 
 `Basic flow:`
 1. Admin clicks close button
 2. System displays message asking for confirmation
 3. Admin clicks confirm button
-4. System removes quiz from quizzes page
+4. System changes quiz status to closed
 5. System remains on quizzes page
 
 `Exceptions:`
@@ -1027,13 +999,13 @@
 
 `Precondition:` Admin is on surveys page
 
-`Postcondition:` Survey closed and removed from surveys page
+`Postcondition:` Survey status changed to closed
 
 `Basic flow:`
 1. Admin clicks close button
 2. System displays message asking for confirmation
 3. Admin clicks confirm button
-4. System removes survey from surveys page
+4. System changes status to closed
 5. System remains on surveys page
 
 `Exceptions:`
@@ -1058,17 +1030,15 @@
 `Postcondition:` Administrator will be able to view Challenges page
 
 `Basic flow:`
-1. Admin clicks drop-down menu
-2. System displays drop-down menu options
-3. Admin clicks on challenges tab 
-4. System retrieves list of challenge details from database
-5. System directs admin to a new page with challenge details
+1. Admin clicks on challenges tab 
+2. System retrieves list of challenge details from database
+3. System directs admin to a new page with challenge details
 
 `Exceptions:`
 
-5. There is no challenges ongoing <br></br>
-5.1 System displays message saying no challenges ongoing <br></br>
-5.2 System remains on challenges page
+3. There is no challenges ongoing <br></br>
+3.1 System displays message saying no challenges ongoing <br></br>
+3.2 System remains on challenges page
 
 ***
 
@@ -1171,7 +1141,7 @@
 
 `Description:` Let the admin view general statistics 
 
-`Trigger:` Adminn clicks on one of the options to display statistics
+`Trigger:` Admin clicks on one of the options to display statistics
 
 `Precondition:` Admin is on transaction page
 
