@@ -83,3 +83,39 @@ In the following document contains all of the meeting minutes for each meet up t
 * Who: Everyone attended + Ashley Herman + Anna Chakravorty
 * What: Met up with Ashley and Anna to discuss what we needed to provide to the them and what they needed to provide to us. We also showed them the current working prototype and received feedback on it.
 * How Long: 1 Hour
+
+### March 1st, 2019.
+
+* Who: Everyone attended + Daniel Chui + Ashley Herman
+* What: Met up to discuss and demo our application to Daniel. Explained what all of us had accomplished and explained what still needed to be worked on and how it needed to be done. Discussed what Ashley would be doing for our application as well.
+* How Long: 30 minutes
+
+### March 8th, 2019.
+
+* Who: Everyone attended + Daniel Chui + Ashley Herman
+* What: Met up to discuss what we would be using for testing, as well as our current development on the application and if we were having any struggles with anything.
+* How Long: 15 minutes
+
+### March 15th, 2019.
+
+* Who: Everyone attended + Daniel Chui + Ashley Herman
+* What: Met up to discuss our marks, and discuss more about testing and what we should be using for testing. On top of this we discussed how far along we were with the project and what Front End Panels we were missing from the designer.
+* How Long: 15 minutes
+
+### March 18th, 2019.
+
+* Who: Everyone attended
+* What: Met up to continue working on the application, discussed how we would be doing referrals as well as how we would be accomplishing geolocation. Finished some of the frontend panels in materialize. Worked on updating surveys/quizzes and exporting them to csv.
+* How Long: 6 hours
+
+### March 19th, 2019.
+
+* Who: Everyone attended
+* What: Met up to continue working on the application, continued to finish front end panels for shop/events/surveys/quizzes. Implemented testing after discussing what we should use for testing. Finished geolocation.
+* How Long: 6 hours
+
+### March 20th, 2019.
+
+* Who: Everyone attended
+* What: Met up to continue working on the application, finished the front end for shops/events/quizzes/surveys/help. Implemented the help page in materialize. Fixed minor bugs with the application. Worked on getting referrals done. Worked on exporting to csv. 
+* How Long: 6 hours
