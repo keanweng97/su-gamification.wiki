@@ -28,4 +28,3 @@ Welcome to the SU Gamification wiki!
 
 # Sprint 4
 
-# Sprint 5
