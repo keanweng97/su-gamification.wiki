@@ -107,13 +107,6 @@
 - Clicking on an item in the redeemable tab will prompt the user if they would like to redeem it, after confirmation it will display a valid barcode to be scanned.
 <br />
 
-## Leaderboard
-<hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Leaderboards.png" width=150></img>
-<br />
-- Clicking on the leaderboard tab on the drop-down menu will bring the user to a page displaying the top users who finished the most challenges.
-<br />
-
 ## Referrals
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Referrals.png" width=150></img>
@@ -123,9 +116,9 @@
 
 ## Help
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/UserHelp.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560628686714437632/f5115927bc5cb43f2b98fb4e42e59572.png" width=150></img>
 <br />
-- Clicking on the help tab on the drop-down menu will bring the user to a page displaying ways of contacting support in the application.
+- Clicking on the help tab on the drop-down menu will bring the user to a page displaying general information and contact information to SU
 <br />
 
 # Admin pages
