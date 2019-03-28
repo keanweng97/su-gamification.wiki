@@ -125,9 +125,10 @@
 
 ## Admin Home
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/AdminHome.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560632772948131869/b47a30a811e3ed59b027fe131913a12e.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560632723287441428/b4e9285f148f83def451840d374d0005.png" width=150></img>
 <br />
-Clicking the drop-down menu at the top right of the application will bring up a menu which allows the admin to switch between pages.
+Clicking the item will allow admin to modify/add/delete things
 <br />
 
 ## Admin Event Panels
