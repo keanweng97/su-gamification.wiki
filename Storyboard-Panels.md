@@ -55,9 +55,9 @@
 
 ## Quiz
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Quiz.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/QuizPass.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/QuizFail.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631450504921099/2faef628d14512430914a0ff335a918e.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631946703667211/31850451bfaba296f318fe72dc76c622.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631642645987342/a87cc416f3baec6a35ebd2226cd5db93.png" width=150></img>
 <br />
 - Clicking on a quiz will bring the user to a new page where they can answer questions to get points and experience. <br></br>
 - If they get all the questions right, they get points and experience. <br></br>
