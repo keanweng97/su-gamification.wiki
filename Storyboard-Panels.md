@@ -120,13 +120,3 @@
 <br />
 - Clicking on the help tab on the drop-down menu will bring the user to a page displaying general information and contact information to SU
 <br />
-
-# Admin pages
-
-## Admin Home
-<hr />
-<img src="https://cdn.discordapp.com/attachments/308781413510152194/560632772948131869/b47a30a811e3ed59b027fe131913a12e.png" width=150></img>
-<img src="https://cdn.discordapp.com/attachments/308781413510152194/560632723287441428/b4e9285f148f83def451840d374d0005.png" width=150></img>
-<br />
-Clicking the item will allow admin to modify/add/delete things
-<br />
