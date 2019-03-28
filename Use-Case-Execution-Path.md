@@ -7,7 +7,7 @@
 ## Use Case 1.01 User Authentication
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
 <br />
 
@@ -18,9 +18,10 @@
 ## Use Case 1.02 View Default Home Page
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
+
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 4
