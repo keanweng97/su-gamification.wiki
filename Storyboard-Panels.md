@@ -19,7 +19,7 @@
 
 ## User Home
 <hr />
-<img src="https://soundwave.su.ualberta.ca/" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
 
 <br />
 - This is the main page of the application which allows the user to select events, quizzes, and surveys to complete for points and experience. <br></br>
