@@ -119,3 +119,21 @@ In the following document contains all of the meeting minutes for each meet up t
 * Who: Everyone attended
 * What: Met up to continue working on the application, finished the front end for shops/events/quizzes/surveys/help. Implemented the help page in materialize. Fixed minor bugs with the application. Worked on getting referrals done. Worked on exporting to csv. 
 * How Long: 6 hours
+
+### March 25th, 2019.
+
+* Who: Everyone attended
+* What: Met up to continue working on the application, general bug fixes regarding static/media root. Started Front-End and Backend for inventorhy. Front end cleaned up bugs with button, added spinners to to stall user so they cannot double press buttons on POST Request
+* How Long: 3 hours
+
+### March 26th, 2019.
+
+* Who: Everyone attended
+* What: Met up to continue working on the application, integrated front and back end of inventory. Fixed csv bug, started work on profiles page, and finished work regarding challenges. Started basic commenting of code clean up.
+* How Long: 4 hours
+
+### March 27th, 2019.
+
+* Who: Everyone attended
+* What: Met up to continue working on the application, integrate profile to display challenges, fixed level up spinner, pushed dev to master to check read/write privilege for csv. Update github wiki to reflect changes, still missing a few panels. Work in progress for referrals and API.
+
