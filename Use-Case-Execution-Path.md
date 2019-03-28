@@ -122,10 +122,14 @@
 ## Use Case 1.09 Exit a Survey
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Survey.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630382379139077/3f26042867c6091a6b9dd0552cde448f.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630664479899649/ab26cae2f08c33ffa22a55dc32bed201.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630930117492747/538b1e08e10a1956412f9d43d9c2df1c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630664479899649/ab26cae2f08c33ffa22a55dc32bed201.png" width=150></img>
+
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> 14 --> Click cancel button or back on mobile
@@ -135,10 +139,14 @@
 ## Use Case 1.10 Exit a Quiz
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Quiz.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630382379139077/3f26042867c6091a6b9dd0552cde448f.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631450504921099/2faef628d14512430914a0ff335a918e.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631946703667211/31850451bfaba296f318fe72dc76c622.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631450504921099/2faef628d14512430914a0ff335a918e.png" width=150></img>
+
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> 17 --> Click cancel button or back on mobile
@@ -177,11 +185,13 @@
 ## Use Case 1.13 View Help
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/UserHelp.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630382379139077/3f26042867c6091a6b9dd0552cde448f.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560628686714437632/f5115927bc5cb43f2b98fb4e42e59572.png" width=150></img>
+
+
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and help tab --> 25
