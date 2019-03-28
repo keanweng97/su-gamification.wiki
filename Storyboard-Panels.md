@@ -2,7 +2,8 @@
 
 <br />
 <img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
-- This screen allows the user/admin to login to the application via their university account.
+
+- User is clicks on login button and it redirects them to Google's oauth page
 <br />
 
 # Authentication page
