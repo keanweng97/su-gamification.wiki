@@ -1157,32 +1157,30 @@
 
 ***
 
-## Use Case 2.18. View Statistics Page ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Use Case 2.18. Export cSV ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 `Related to user story :` US 2.17
 
 `Actors:` Admin
 
-`Description:` Let the admin view general statistics 
+`Description:` Let the admin export the application information to CSV
 
 `Trigger:` Admin clicks on one of the options to display statistics
 
-`Precondition:` Admin is on transaction page
+`Precondition:` Admin is on admin page
 
-`Postcondition:` Desired statistics displayed on screen
+`Postcondition:` Admin has downloaded the CSV
 
 `Basic flow:`
-1. Admin clicks on statistics from dropdown
-2. System retrieves the default shop statistic  
-3. Admin selects a semester, an activity or event
-4. System retrieves results and displays on screen
+1. Admin clicks on either event, survey or quiz page
+2. Admin selects box for which information they want to export and press go
+3. System generates csv data and downloads onto the administrators computer
+4. Administrator opens csv and views the csv information
 
 `Exceptions:`
 
 2. No statistics available at inception of app <br></br>
-2.1 Displays empty charts
-4. No statistics available at inception of app <br></br>
-4.1 Displays empty charts
+2.1 There is nothing to select
 
 ***
 
