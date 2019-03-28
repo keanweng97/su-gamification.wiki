@@ -19,11 +19,10 @@
 
 ## User Home
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/UserReferral.png" width=150></img>
+<img src="https://soundwave.su.ualberta.ca/" width=150></img>
 
 <br />
 - This is the main page of the application which allows the user to select events, quizzes, and surveys to complete for points and experience. <br></br>
-- If this is the first time the user logged in, they will be prompted with a message asking if they have a referral code. <br></br>
 - First login everyday will popup with a daily login message.
 <br />
 
