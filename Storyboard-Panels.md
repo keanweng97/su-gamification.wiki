@@ -88,11 +88,13 @@
 ## Shop
 <hr />
 <img src="https://cdn.discordapp.com/attachments/534174393983565862/560526850397438004/0b0297683c38a455d2c97d1175e58fee.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/ShopConfirm.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560628046735081503/dab69e1a897497ee0923ecc6d25e3931.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560628218437304320/8916919464a0cc44c712b0c05ed19017.png" width=150></img>
 
 <br />
 - Clicking the shop tab on the drop-down menu will bring the user to a page containing items purchasable with points earned in the application. <br></br>
 - Clicking on an item will display a message asking the user if they would like to purchase the item.
+- After clicking purchase it will popup another screen congratulating them on purchase and redirecting them back to shop or inventory
 <br />
 
 ## Redeemables
