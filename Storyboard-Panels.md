@@ -65,7 +65,7 @@
 
 ## User Drop-down Menu
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630382379139077/3f26042867c6091a6b9dd0552cde448f.png" width=150></img>
 <br />
 - Clicking the drop-down menu at the top right of the application will bring up a menu which allows the user to switch between pages.
 <br />
