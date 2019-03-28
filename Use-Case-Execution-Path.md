@@ -78,10 +78,11 @@
 ## Use Case 1.06 Attend an Event
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/eventInfo.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560525986735587348/773fadfffaf352ca3fa384181777992b.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560526254860664842/b5f06384fa28689f41eff698813addaf.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> 5 --> Click attend event when geolocation detects user in proximity
@@ -91,13 +92,13 @@
 ## Use Case 1.07 Buy Items from the Shop
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Shop.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/ShopConfirm.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/ShopConfirm2.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560526850397438004/0b0297683c38a455d2c97d1175e58fee.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560628046735081503/dab69e1a897497ee0923ecc6d25e3931.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560628218437304320/8916919464a0cc44c712b0c05ed19017.png" width=150></img>
+
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and shop tab --> 11 --> 12 --> 13
@@ -107,10 +108,11 @@
 ## Use Case 1.08 View Event
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/eventInfo.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560525986735587348/773fadfffaf352ca3fa384181777992b.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560526254860664842/b5f06384fa28689f41eff698813addaf.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> 5 
@@ -160,10 +162,11 @@
 ## Use Case 1.12 View event location on google maps
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/eventInfo.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560525986735587348/773fadfffaf352ca3fa384181777992b.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560526254860664842/b5f06384fa28689f41eff698813addaf.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/googleApi.png" width=150></img>
 <br />
 
