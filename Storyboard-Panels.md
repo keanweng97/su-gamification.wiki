@@ -1,7 +1,7 @@
 # Login page
 
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
 <br />
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 - This screen allows the user/admin to login to the application via their university account.
 <br />
 
@@ -9,6 +9,7 @@
 
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
+
 <br />
 - This screen brings the user/admin to the university login for authentication.
 <br />
@@ -18,8 +19,7 @@
 ## User Home
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/UserReferral.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/DailyLogin.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
+
 <br />
 - This is the main page of the application which allows the user to select events, quizzes, and surveys to complete for points and experience. <br></br>
 - If this is the first time the user logged in, they will be prompted with a message asking if they have a referral code. <br></br>
@@ -28,7 +28,7 @@
 
 ## Event Info
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/eventInfo.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560525986735587348/773fadfffaf352ca3fa384181777992b.png" width=150></img>
 <br />
 - Clicking on an event will bring the user to a new page containing more information on the event.
 <br />
