@@ -30,6 +30,8 @@
 ## Event Info
 <hr />
 <img src="https://cdn.discordapp.com/attachments/534174393983565862/560525986735587348/773fadfffaf352ca3fa384181777992b.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560526254860664842/b5f06384fa28689f41eff698813addaf.png" width=150></img>
+
 <br />
 - Clicking on an event will bring the user to a new page containing more information on the event.
 <br />
