@@ -45,9 +45,10 @@
 
 ## Survey
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Survey.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Survey2.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/SurveyCompletion.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630664479899649/ab26cae2f08c33ffa22a55dc32bed201.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560630930117492747/538b1e08e10a1956412f9d43d9c2df1c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631068068151296/f935f430fdcfcad84078ff141e777c38.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560631243809619968/424bad61bdb050669f9bb502364fd886.png" width=150></img>
 <br />
 - Clicking on a survey will bring the user to a new page with a survey the user can fill out for points.
 <br />
