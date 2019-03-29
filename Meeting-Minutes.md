@@ -138,3 +138,8 @@ In the following document contains all of the meeting minutes for each meet up t
 * What: Met up to continue working on the application, integrate profile to display challenges, fixed level up spinner, pushed dev to master to check read/write privilege for csv. Update github wiki to reflect changes, still missing a few panels. Work in progress for referrals and API.
 * How Long: 4 hours
 
+### March 29th, 2019.
+
+* Who: Everyone attended + Daniel Chui + Ashley Herman
+* What: Met up to discuss what was currently done during sprint 4, how to integrate Ashley's portion of the application, and what still needed to be done for the remainder of sprint 4. 
+* How Long: 30 minutes
