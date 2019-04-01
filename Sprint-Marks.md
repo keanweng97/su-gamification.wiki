@@ -41,3 +41,26 @@
 4. Missing deployed instance
 5. When I try to view your UML in a new window, the links between components is missing... not sure if you can fix this?
 6. Folder naming needs to be consistent; some folders are capitalized, some are not. 
+
+# Sprint 3 Marks
+
+
+## Breakdown
+
+| Component                  | Mark   |
+|----------------------------|--------|
+| Requirements Revised		 | 5/5  |
+| Detailed Design          	| 10/10  |
+| Codebase           		| 20/35  |
+| Tests           			| 10/20  |
+| Meetings                   | 8/10  |
+| Wildcard                   | 5/15    |
+| Total                      | 100/100 |
+
+
+## Comments
+
+1. Make sure that your deployment/class diagrams are updated to match what was actually implemented.
+2. Update high level architecture with deployment, if possible. This will include the interface with Ashley's gamification code
+3. Add more integration/e2e tests
+4. Add workflow/sequence diagrams for levelling up/redeeming points
