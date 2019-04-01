@@ -51,10 +51,10 @@
 |----------------------------|--------|
 | Requirements Revised		 | 5/5  |
 | Detailed Design          	| 10/10  |
-| Codebase           		| 20/35  |
-| Tests           			| 10/20  |
-| Meetings                   | 8/10  |
-| Wildcard                   | 5/15    |
+| Codebase           		| 35/35  |
+| Tests           			| 20/20  |
+| Meetings                   | 10/10  |
+| Wildcard                   | 15/15    |
 | Total                      | 100/100 |
 
 
