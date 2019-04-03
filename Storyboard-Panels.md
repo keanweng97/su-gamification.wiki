@@ -109,7 +109,7 @@
 
 ## Referrals
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Referrals.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563086287750430741/92e70cddc1ebb2a3595a1d9489d4462b.png" width=150></img>
 <br />
 - Clicking on the referrals tab on the drop-down menu will bring the user to a page displaying the users they have referred.
 <br />
