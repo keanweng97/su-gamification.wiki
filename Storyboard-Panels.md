@@ -73,14 +73,14 @@
 
 ## Profile
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Profile.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563105547981815861/b5b7b2d22ccf7075349577cd24cf98c6.png" width=150></img>
 <br />
 - Clicking the profile tab on the drop-down menu will bring the user to a page containing statistics on the user, as well as challenges they have completed or are in-progress.
 <br />
 
 ## Transactions
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/TransactionLog.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563086287750430741/92e70cddc1ebb2a3595a1d9489d4462b.png" width=150></img>
 <br />
 - Clicking the transaction tab on the drop-down menu will bring the user to a page showing the point history of the user.
 <br />
