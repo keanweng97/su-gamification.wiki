@@ -99,9 +99,9 @@
 
 ## Redeemables
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Redeemables.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/RedeemablesPopup.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/RedeemablesPopup2.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563088063228674051/0879809e454d877473986a43b999f67c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563108220835594290/44fbfdcf97f8ae6b697d942e56d70742.png" width=150></img>
+
 <br />
 - Clicking the redeemables tab on the drop-down menu will bring the user to a page containing items the users have purchased and unclaimed. <br></br>
 - Clicking on an item in the redeemable tab will prompt the user if they would like to redeem it, after confirmation it will display a valid barcode to be scanned.
