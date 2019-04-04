@@ -27,4 +27,4 @@
 ### Additional information for dev team.
 * [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
 * [General Rule for Assigning Tasks](https://github.com/cmput401-winter2019/su-gamification/wiki/General-Rule-for-Assigning-Tasks)
-
+* [Sprint Marks](https://github.com/cmput401-winter2019/su-gamification/wiki/Sprint-Marks)
