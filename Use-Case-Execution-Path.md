@@ -33,8 +33,7 @@
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
 <img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
 <img src="https://cdn.discordapp.com/attachments/308781413510152194/560630382379139077/3f26042867c6091a6b9dd0552cde448f.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Profile.png" width=150></img>
-
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563105547981815861/b5b7b2d22ccf7075349577cd24cf98c6.png" width=150></img>
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and profile tab --> 9
 
 <br />
@@ -200,11 +199,11 @@
 ## Use Case 1.14 View Redeemables
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Redeemables.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563088063228674051/0879809e454d877473986a43b999f67c.png" width=150></img>
+
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and redeemables tab --> 20
@@ -214,13 +213,12 @@
 ## Use Case 1.15 View Coupon
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Redeemables.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/RedeemablesPopup.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/RedeemablesPopup2.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563088063228674051/0879809e454d877473986a43b999f67c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563108220835594290/44fbfdcf97f8ae6b697d942e56d70742.png" width=150></img>
+
 
 <br />
 
@@ -235,37 +233,21 @@
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
 <img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
 <img src="https://cdn.discordapp.com/attachments/534174416947642388/563105547981815861/b5b7b2d22ccf7075349577cd24cf98c6.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Profile.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Profile2.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563118468501733387/7e0ff0e546f5ec4b6c1cd41d1cb03876.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and profile tab --> 10 --> Complete a challenge --> 9 
 
 <br />
 
-## Use Case 1.17 View Leaderboard
-
-<hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Leaderboards.png" width=150></img>
-<br />
-
-`Flow: ` 0 --> 1 --> 4 --> Click drop-down, and leaderboards tab --> 7
-
-<br />
-
 ## Use Case 1.18 View Challenges
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Profile.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Profile2.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563105547981815861/b5b7b2d22ccf7075349577cd24cf98c6.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563118624617922580/5e90caef838c4bc212b6e3a1d2d9f567.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and profile tab --> 9 --> 10
@@ -275,11 +257,10 @@
 ## Use Case 1.19 View Transaction Logs
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/TransactionLog.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563086287750430741/92e70cddc1ebb2a3595a1d9489d4462b.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and transaction tab --> 23
@@ -289,25 +270,15 @@
 ## Use Case 1.20 User Referral
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/UserReferral.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563086287750430741/92e70cddc1ebb2a3595a1d9489d4462b.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 2
 
 <br />
-
-## Use Case 1.21 View Referrals
-
-<hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Home.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/HomeDropdown.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/Referrals.png" width=150></img>
-<br />
-
 `Flow: ` 0 --> 1 --> 4 --> Click drop-down, and referrals tab --> 24
 
 <br />
