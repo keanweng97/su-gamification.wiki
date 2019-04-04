@@ -1,7 +1,8 @@
-Welcome to the SU Gamification wiki!
+#Welcome to the Gamification for Student Engagement Wiki!
 
-# Sprint 1
-## Reference Documentation
+![](https://cdn.discordapp.com/attachments/512114974030692382/563409540083613697/Group_158_Copy.png)
+
+### Below you will find all of the reference documentation needed to understand the Gamification for Student Engagement system.
 
 * Storyboard and UI
     * [Full Storyboard](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardV5.pdf)
@@ -21,10 +22,4 @@ Welcome to the SU Gamification wiki!
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1GxohFZqzcBocizi79fs4uNl1Pb6G4Ve-9zuxM7-Bc9I/edit#gid=1115838130)
 * [General Rule for Assigning Tasks](https://github.com/cmput401-winter2019/su-gamification/wiki/General-Rule-for-Assigning-Tasks)
 * [High Level Design (UML)](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/SU%20Gamification%20UML.png)
-
-# Sprint 2
-
-# Sprint 3
-
-# Sprint 4
 
