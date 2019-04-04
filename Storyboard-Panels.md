@@ -120,3 +120,11 @@
 <br />
 - Clicking on the help tab on the drop-down menu will bring the user to a page displaying general information and contact information to SU
 <br />
+
+## Daily Login
+<hr />
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563433382155911235/127.0.0.1_8000_events_iPhone_X_1.png" width=150></img>
+<br />
+- Clicking on the help tab on the drop-down menu will bring the user to a page displaying general information and contact information to SU
+<br />
+
