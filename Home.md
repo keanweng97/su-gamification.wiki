@@ -14,17 +14,17 @@
 * [Use Case Execution Paths](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Case-Execution-Path)
 
 ### User Stories & Cases
-    * [User Stories](https://github.com/cmput401-winter2019/su-gamification/wiki/User-Stories)
-    * [Use Cases](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Cases)
+* [User Stories](https://github.com/cmput401-winter2019/su-gamification/wiki/User-Stories)
+* [Use Cases](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Cases)
 
 ### Project Overview
-    * [Full Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Full-Project-Description)
-    * [Summarized Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Summarized-Project-Description)
-    * [Glossary](https://github.com/cmput401-winter2019/su-gamification/wiki/Glossary)
-    * [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
-    * [High Level Design (UML)](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/SU%20Gamification%20UML.png)
+* [Full Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Full-Project-Description)
+* [Summarized Project Description](https://github.com/cmput401-winter2019/su-gamification/wiki/Summarized-Project-Description)
+* [Glossary](https://github.com/cmput401-winter2019/su-gamification/wiki/Glossary)
+* [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
+* [High Level Design (UML)](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/SU%20Gamification%20UML.png)
 
 ## Additional information for dev team.
-    * [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
-    * [General Rule for Assigning Tasks](https://github.com/cmput401-winter2019/su-gamification/wiki/General-Rule-for-Assigning-Tasks)
+* [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
+* [General Rule for Assigning Tasks](https://github.com/cmput401-winter2019/su-gamification/wiki/General-Rule-for-Assigning-Tasks)
 
