@@ -109,7 +109,7 @@
 
 ## Referrals
 <hr />
-<img src="https://cdn.discordapp.com/attachments/534174416947642388/563086287750430741/92e70cddc1ebb2a3595a1d9489d4462b.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/563172185892454420/1dcd5b9c83e2ec51c62c3d202b2ccf6a.png" width=150></img>
 <br />
 - Clicking on the referrals tab on the drop-down menu will bring the user to a page displaying the users they have referred.
 <br />
