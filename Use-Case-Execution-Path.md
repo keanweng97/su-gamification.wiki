@@ -273,7 +273,7 @@
 <img src="https://cdn.discordapp.com/attachments/534174393983565862/560524334851031040/980ce345e847b860ce67d8268146d50c.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
 <img src="https://cdn.discordapp.com/attachments/308781413510152194/560629750826139648/cc2d4a08ce4bbfe9b0f5bb7b07413e5c.png" width=150></img>
-<img src="https://cdn.discordapp.com/attachments/534174416947642388/563086287750430741/92e70cddc1ebb2a3595a1d9489d4462b.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/308781413510152194/563172185892454420/1dcd5b9c83e2ec51c62c3d202b2ccf6a.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 2
@@ -288,7 +288,6 @@
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/DailyLogin.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 3
