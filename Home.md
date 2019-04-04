@@ -24,7 +24,7 @@
 * [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
 * [High Level Design (UML)](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/SU%20Gamification%20UML.png)
 
-## Additional information for dev team.
+### Additional information for dev team.
 * [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
 * [General Rule for Assigning Tasks](https://github.com/cmput401-winter2019/su-gamification/wiki/General-Rule-for-Assigning-Tasks)
 
