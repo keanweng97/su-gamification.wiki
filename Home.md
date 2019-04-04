@@ -8,8 +8,6 @@
 ### Storyboard and UI
 
 * [Full Storyboard](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardV5.pdf)
-* [Full Storyboard Web Browser Non PDF Version](https://xd.adobe.com/spec/1295ab4f-61b1-491d-620e-b22e4f49de24-64a4/)
-* [Interactive Storyboard](https://xd.adobe.com/view/f72688ce-892e-4ca3-4bf4-232300aba3e8-8117/)
 * [Individual Panels](https://github.com/cmput401-winter2019/su-gamification/wiki/Storyboard-Panels)
 * [Use Case Execution Paths](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Case-Execution-Path)
 
