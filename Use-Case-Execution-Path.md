@@ -288,6 +288,7 @@
 <hr />
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/login.png" width=150></img>
 <img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
+<img src="https://cdn.discordapp.com/attachments/534174416947642388/563433382155911235/127.0.0.1_8000_events_iPhone_X_1.png" width=150></img>
 <br />
 
 `Flow: ` 0 --> 1 --> 3
