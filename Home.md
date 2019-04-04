@@ -28,3 +28,5 @@
 * [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
 * [General Rule for Assigning Tasks](https://github.com/cmput401-winter2019/su-gamification/wiki/General-Rule-for-Assigning-Tasks)
 * [Sprint Marks](https://github.com/cmput401-winter2019/su-gamification/wiki/Sprint-Marks)
+
+![](https://cdn.discordapp.com/attachments/512114974030692382/563411786338926593/Group_397.png)
