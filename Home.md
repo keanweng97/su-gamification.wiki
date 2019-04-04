@@ -1,3 +1,5 @@
+![](https://cdn.discordapp.com/attachments/512114974030692382/563409986953412638/Bitmap.png)
+
 # Welcome to the Gamification for Student Engagement Wiki!
 
 ![](https://cdn.discordapp.com/attachments/512114974030692382/563409540083613697/Group_158_Copy.png)
