@@ -143,3 +143,15 @@ In the following document contains all of the meeting minutes for each meet up t
 * Who: Everyone attended + Daniel Chui + Ashley Herman
 * What: Met up to discuss what was currently done during sprint 4, how to integrate Ashley's portion of the application, and what still needed to be done for the remainder of sprint 4. 
 * How Long: 30 minutes
+
+### April 3, 2019.
+
+* Who: Everyone attended
+* What: Met up to discuss what tasks were left for sprint 4 that needed to be finished. Fixed barcodes, referrals, changed static urls to dynamic urls, and started documentation.
+* How Long: 8 hours
+
+### April 4, 2019.
+
+* Who: Everyone attended
+* What: Finished up remaining tasks on GitHub. Fixed minor bugs both frontend and backend, updated UML, high level architecture, storyboard, wiki, and continuing/finishing documentation.
+* How Long: 10 hours
