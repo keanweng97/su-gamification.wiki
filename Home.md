@@ -23,6 +23,7 @@
 * [Similar Products](https://github.com/cmput401-winter2019/su-gamification/wiki/Similar-Products)
 * [High Level Design (UML)](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/SU%20Gamification%20UML.png)
 * [High Level Architecture](https://github.com/cmput401-winter2019/su-gamification/wiki/High-level-Architecture)
+* [Comprehensive Documentation](https://docs.google.com/document/d/1dKLWu-LKMQco4noX8F0gljV_mJzlpf4W8oU7Z-jOd_U/edit?usp=sharing)
 
 ### Additional information for development team
 * [Meeting Minutes](https://github.com/cmput401-winter2019/su-gamification/wiki/Meeting-Minutes)
