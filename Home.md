@@ -8,7 +8,7 @@
 ### Storyboard and UI
 
 * [Full Storyboard](https://github.com/cmput401-winter2019/su-gamification/blob/dev/docs/401%20Final%20Storyboard%20(1).pdf)
-* [Sequence Diagram for Points/EXP](https://github.com/cmput401-winter2019/su-gamification/blob/dev/docs/EXP_or_Points_Sequence_Diagram.pdf)
+* [Sequence Diagram for Points/EXP](https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/EXP_or_Points_Sequence_Diagram%20(1).pdf)
 * [Individual Panels](https://github.com/cmput401-winter2019/su-gamification/wiki/Storyboard-Panels)
 * [Use Case Execution Paths](https://github.com/cmput401-winter2019/su-gamification/wiki/Use-Case-Execution-Path)
 
