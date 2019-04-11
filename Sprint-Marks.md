@@ -64,3 +64,21 @@
 2. Update high level architecture with deployment, if possible. This will include the interface with Ashley's gamification code
 3. Add more integration/e2e tests
 4. Add workflow/sequence diagrams for levelling up/redeeming points
+
+# Sprint 4 Marks
+
+| Component                  | Mark   |
+|----------------------------|--------|
+| Code and Documents Sync		 | 10/10  |
+| Deployment/Env Documentation     | 10/10  |
+| Codebase           		| 35/35  |
+| Tests           			| 20/20  |
+| Meetings                   | 10/10  |
+| Wildcard                   | 15/15    |
+| Total                      | 100/100 |
+
+## Comments
+
+1. Is it possible to add mobile friendly features to the webapp? (eg. swipe to open drawer instead of needing to click the button)
+2. Great user manual
+3. Good job on the sequence diagram
