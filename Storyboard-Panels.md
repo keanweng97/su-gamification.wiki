@@ -9,7 +9,7 @@
 # Authentication page
 
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/oauth.png" width=150></img>
+<img src="https://github.com/keanweng97/su-gamification/blob/main/docs/StoryboardPanels/oauth.png" width=150></img>
 
 <br />
 - This screen brings the user/admin to the university login for authentication.
@@ -38,7 +38,7 @@
 
 ## Google maps
 <hr />
-<img src="https://github.com/cmput401-winter2019/su-gamification/blob/master/docs/StoryboardPanels/googleApi.png" width=150></img>
+<img src="https://github.com/keanweng97/su-gamification/blob/main/docs/StoryboardPanels/googleApi.png" width=150></img>
 <br />
 - Clicking on the map icon on the event page will open up location of the event on google maps.
 <br />
